@@ -1,0 +1,1262 @@
+[
+  {
+    "client_field": "ID",
+    "gwh": "pc_job.id",
+    "hubio_mapped_field": "pc_job.id",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Internally",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "coreFinder",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JobStarted",
+    "gwh": "pc_job.createtime",
+    "hubio_mapped_field": "pc_job.createtime",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "New",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "NewlyImported",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ProcessType",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Contingency",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CreateTime",
+    "gwh": "pc_job.createtime",
+    "hubio_mapped_field": "pc_job.createtime",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "CreateUser",
+    "gwh": "pc_job.createuserid",
+    "hubio_mapped_field": "pc_job.createuserid",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Frozen",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "FrozenSet",
+    "gwh": "pc_policyperiod.frozensetid",
+    "hubio_mapped_field": "pc_policyperiod.frozensetid",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "UpdateUser",
+    "gwh": "pc_job.updateuserid",
+    "hubio_mapped_field": "pc_job.updateuserid",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "FormPattern",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JobType",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AccountSyncingEnabled",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AccountSyncingIsDateAware",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AckContainer_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AllActivities",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AllAssigned",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AllOpenActivities",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AmountPaid",
+    "gwh": "pc_patransaction.amount",
+    "hubio_mapped_field": "pc_patransaction.amount",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "AppEventSyncStatus",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ApplicationMajorVersion",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ApplicationMinorVersion",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ArchiveDate",
+    "gwh": "pc_policyperiod.archivedate",
+    "hubio_mapped_field": "pc_policyperiod.archivedate",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "ArchivedEntityPurgeDate",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ArchiveFailure",
+    "gwh": "pc_policyperiod.archivefailureid",
+    "hubio_mapped_field": "pc_policyperiod.archivefailureid",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "ArchiveFailureDetails",
+    "gwh": "pc_policyperiod.archivefailuredetailsid",
+    "hubio_mapped_field": "pc_policyperiod.archivefailuredetailsid",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "ArchiveSchemaInfo",
+    "gwh": "pc_policyperiod.archivescheminfo",
+    "hubio_mapped_field": "pc_policyperiod.archivescheminfo",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "ArchiveState",
+    "gwh": "pc_policyperiod.archivestate",
+    "hubio_mapped_field": "pc_policyperiod.archivestate",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "BCMessageSentTimestamp_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CloseDate",
+    "gwh": "pc_job.closedate",
+    "hubio_mapped_field": "pc_job.closedate",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Complete",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ContingencyInitiator",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CreatedByPostBindWF_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CurrentRoleAssignment",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "DateQuoteNeeded",
+    "gwh": "pc_job.datequoteneeded",
+    "hubio_mapped_field": "pc_job.datequoteneeded",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Description",
+    "gwh": "pc_job.description",
+    "hubio_mapped_field": "pc_job.description",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "DHMessageSentTimestamp_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "DHMessageStatus_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "DigitalEmailUrl_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Represents",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "DiscountImpliedPolicyChange",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "DisplayStatus",
+    "gwh": "pc_job.status",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "DisplayType",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Documents",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "EarlyFraudDetection_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ExcludedFromArchive",
+    "gwh": "pc_policyperiod.excludedfromarchive",
+    "hubio_mapped_field": "pc_policyperiod.excludedfromarchive",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "ExcludeReason",
+    "gwh": "pc_policyperiod.excludereason",
+    "hubio_mapped_field": "pc_policyperiod.excludereason",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "ExtensionsVersion",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "finder",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Icon",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "IncludeDownPayments",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "InvoiceItemFilterType",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "IsJobStartedInDigital_Ext",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JOBADDED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JOBCHANGED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JobGroup",
+    "gwh": "pc_job.jobgroup",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "JobNumber",
+    "gwh": "pc_job.jobnumber",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "JobNumberDenorm",
+    "gwh": "pc_job.jobnumberdenorm",
+    "hubio_mapped_field": "pc_job.jobnumberdenorm",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "JOBPURGED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JOBREMOVED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "LatestPeriod",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ManualMigrationJob_ECO",
+    "gwh": "pc_job.policychangetype",
+    "hubio_mapped_field": "pc_job.policychangetype",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "MaxNumberOfQuotes",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "MaxNumberOfSideBySideQuotes",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "MigrationJob",
+    "gwh": "pc_job.policychangetype",
+    "hubio_mapped_field": "pc_job.policychangetype",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "MigrationJobInfo_Ext",
+    "gwh": "pc_job.jobnumber",
+    "hubio_mapped_field": "pc_job.jobnumber",
+    "confidence_level": 0.9
+  },
+  {
+    "client_field": "NewTerm",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "NextPurgeCheckDate",
+    "gwh": "pc_job.nextpurgecheckdate",
+    "hubio_mapped_field": "pc_job.nextpurgecheckdate",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "NotRequiredReason_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "The",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "NotRequiredReasonDesc_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "OOSJob",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PublicIDOfRoot",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PurgeStatus",
+    "gwh": "pc_job.purgestatus",
+    "hubio_mapped_field": "pc_job.purgestatus",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "QuoteGroupRequestID",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "QuotingClient_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RedistributePayments",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "restrictors",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RestV1_CCPolicySystemId",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RestV1_IncludeGraphActivities",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RestV1_JobRolesId",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RestV1_JobVersionParam",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RestV1_Period",
+    "gwh": "pc_policyperiod.period",
+    "hubio_mapped_field": "pc_policyperiod.period",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "RestV1_ReportingTrendSynopsis",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RestV1_SortedActivities",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RestV1_SortedRoleAssignments",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ResultingBoundPeriod",
+    "gwh": "pc_policyperiod.boundperiod",
+    "hubio_mapped_field": "pc_policyperiod.boundperiod",
+    "confidence_level": 0.9
+  },
+  {
+    "client_field": "SelectedVersion",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "SETUPDIGITALACCOUNT_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "SideBySide",
+    "gwh": "pc_job.sidebyside",
+    "hubio_mapped_field": "pc_job.sidebyside",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "SubmissionWithRenewalTermsJob_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Subtype",
+    "gwh": "pc_job.subtype",
+    "hubio_mapped_field": "pc_policycontactrole.subtype",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "SuppressDocumentPrinting_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "SuppressDocuments_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "types",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Underwriter",
+    "gwh": "pc_policycontactrole.preferredunderwriterid",
+    "hubio_mapped_field": "pc_policycontactrole.preferredunderwriterid",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "UPDATECUSTOMERSCORE_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "VersionString",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Viewable",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "WithdrawalReason_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ActivePeriods",
+    "gwh": "pc_policyperiod.periodid",
+    "hubio_mapped_field": "pc_policyperiod.periodid",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "Activities",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AppliedOilTankRevisedTerms",
+    "gwh": "pc_policyperiod.revisedterms",
+    "hubio_mapped_field": "pc_policyperiod.revisedterms",
+    "confidence_level": 0.9
+  },
+  {
+    "client_field": "AppliedRevisedTerms_ECO",
+    "gwh": "pc_policyperiod.revisedterms",
+    "hubio_mapped_field": "pc_policyperiod.revisedterms",
+    "confidence_level": 0.9
+  },
+  {
+    "client_field": "MVRApplicationStatuses_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Notes",
+    "gwh": "pc_job.notes",
+    "hubio_mapped_field": "pc_job.notes",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Periods",
+    "gwh": "pc_policyperiod.periodid",
+    "hubio_mapped_field": "pc_policyperiod.periodid",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "RevisedTerms_ECO",
+    "gwh": "pc_policyperiod.revisedterms",
+    "hubio_mapped_field": "pc_policyperiod.revisedterms",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "RoleAssignments",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "StandaloneLettersRevisedTerms_Ext",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "UpFrontPayments",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Account",
+    "gwh": "pc_policyperiod.accountlocation",
+    "hubio_mapped_field": "pc_policyperiod.accountlocation",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "AmountSum",
+    "gwh": "pc_patransaction.amount",
+    "hubio_mapped_field": "pc_patransaction.amount",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "FirstJobDate",
+    "gwh": "pc_job.createtime",
+    "hubio_mapped_field": "pc_job.createtime",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "LastJobDate",
+    "gwh": "pc_job.closedate",
+    "hubio_mapped_field": "pc_job.closedate",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Name",
+    "gwh": "pc_contact.name",
+    "hubio_mapped_field": "pc_contact.name",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "NumJobs",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Jobs",
+    "gwh": "pc_job.jobnumber",
+    "hubio_mapped_field": "pc_job.jobnumber",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Letter",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ForeignEntity",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Owner",
+    "gwh": "pc_policycontactrole.subtype",
+    "hubio_mapped_field": "pc_policycontactrole.subtype",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "Active",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignedByUser",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignedGroup",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignedQueue",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Either",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignedUser",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignedUserWithUpdate",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ASSIGNMENTADDED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ASSIGNMENTCHANGED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignmentDate",
+    "gwh": "pc_job.assignmentdate",
+    "hubio_mapped_field": "pc_job.assignmentdate",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "ASSIGNMENTREMOVED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignmentRole",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AssignmentStatus",
+    "gwh": "pc_job.assignmentstatus",
+    "hubio_mapped_field": "pc_job.assignmentstatus",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Date",
+    "gwh": "pc_job.date",
+    "hubio_mapped_field": "pc_job.date",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "PreviousQueue",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PreviousUser",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Role",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "User",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "UserID",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AutoDelete",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "BasedOnEffectiveDate",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.5
+  },
+  {
+    "client_field": "DisableFormsInference",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "DisableRating",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "DisableSynchronization",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "IsManualMigration_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ReplacementCostInflated_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "UpdatePayload",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "A",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "LastEvalTime",
+    "gwh": "pc_policyperiod.editeffectivedate",
+    "hubio_mapped_field": "pc_policyperiod.editeffectivedate",
+    "confidence_level": 0.8
+  },
+  {
+    "client_field": "Period",
+    "gwh": "pc_policyperiod.periodstart",
+    "hubio_mapped_field": "pc_policyperiod.periodstart",
+    "confidence_level": 0.9
+  },
+  {
+    "client_field": "PolicyHold",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "LastUpdateTime",
+    "gwh": "pc_job.updatetime",
+    "hubio_mapped_field": "pc_job.updatetime",
+    "confidence_level": 0.9
+  },
+  {
+    "client_field": "NumRetries",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Priority",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ProcessHistory",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ProcessHistoryID",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "QueueType",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Status",
+    "gwh": "pc_policyperiod.status",
+    "hubio_mapped_field": "pc_policyperiod.status",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "Target",
+    "gwh": "pc_policy.id",
+    "hubio_mapped_field": "pc_policy.id",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "LoadCommandID",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PolicyHoldRule",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ActualSchedule",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ConfigSchedule",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "NextTime",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Version",
+    "gwh": "pc_policylocation.beanversion",
+    "hubio_mapped_field": "pc_policylocation.beanversion",
+    "confidence_level": 0.95
+  },
+  {
+    "client_field": "BPCPolicyRecord",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JOBUSERROLEASSIGNMENTREMOVED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Retired",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CheckedOutBy",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "denorm",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ChannelType_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Comments",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "RetiredValue",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Attempts",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Job",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PrimaryInsuredNameDenorm",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ServerId",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CurrentAssignment",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "GroupID",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ProducerChangeSource_Ext",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JOBUSERROLEASSIGNMENTCHANGED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CanCopyCoverages",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PortfolioTransferJob_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AvailableSince",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AvailableSinceAsLong",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "UpdateTime",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "BusinessCreationTime",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PreviousGroup",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Policy",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "JOBUSERROLEASSIGNMENTADDED_EVENT",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CreationTime",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PolicyTerm",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PolicyNumberOrJobNumber",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "AvailableSinceAsDate",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PublicID",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "campaignCode_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Exception",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PrimaryInsuredName",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "Group",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "CanUpdatePeriodDates",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "TYPE",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PlatformMinorVersion",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "BCMessageStatus_ECO",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PlatformMajorVersion",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "ArchivePartition",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  },
+  {
+    "client_field": "PendingReindex",
+    "gwh": "",
+    "hubio_mapped_field": "",
+    "confidence_level": 0.0
+  }
+]

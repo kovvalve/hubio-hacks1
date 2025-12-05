@@ -1,0 +1,560 @@
+{
+  "get_transactions": {
+    "HHTargetTable": "get_transactions",
+    "description": "Transaction identification and policy period information. Base table for all downstream processing.",
+    "GWHSourceTables": [
+      "pc_job",
+      "pc_policy",
+      "pc_policyperiod",
+      "pc_personalvehicle",
+      "pc_vehicledriver",
+      "pctl_reasoncode",
+      "pc_producercode",
+      "pctl_job",
+      "pctl_policyperiodstatus"
+    ],
+    "ETLColumn": [
+      {
+        "pc_job.jobnumber": "jobnumber",
+        "pc_job.id": "job_id",
+        "pc_policyperiod.id": "trans_id",
+        "pc_job.policyterm": "policyterm",
+        "pctl_job.typecode": "trans_type",
+        "pc_job.closedate": "trans_proc_dts",
+        "pc_job.updatetime": "updatetime",
+        "pc_job.createtime": "createtime",
+        "pctl_policyperiodstatus.typecode": "status",
+        "pc_producercode.codedenorm": "agency_cd",
+        "pctl_reasoncode.typecode": "cancelreasoncode",
+        "pc_policyperiod.uwcompany": "uwcompany",
+        "pc_policyperiod.policynumber": "policynumber",
+        "pc_policyperiod.periodstart": "pol_effective_dt",
+        "pc_policyperiod.periodend": "pol_expiry_dt",
+        "pc_policyperiod.editeffectivedate": "trans_eff_dt",
+        "pc_policyperiod.pol_key": "pol_key",
+        "pc_personalvehicle.fixedid": "veh_key",
+        "pc_vehicledriver.fixedid": "pa_veh_drvr_key",
+        "pc_vehicledriver.policydriver": "pa_drvr_key"
+      }
+    ],
+    "_join_conditions": [
+      {
+        "description": "Join job to policy to get product code",
+        "tables": [
+          "pc_job",
+          "pc_policy"
+        ],
+        "join_type": "left join",
+        "join_condition": "pc_job.policyid = pc_policy.id"
+      },
+      {
+        "description": "Join job to policy period",
+        "tables": [
+          "pc_job",
+          "pc_policyperiod"
+        ],
+        "join_type": "left join",
+        "join_condition": "pc_job.id = pc_policyperiod.jobid AND pc_job.policyterm = pc_policyperiod.policytermid AND pc_job.policyid = pc_policyperiod.policyid"
+      },
+      {
+        "description": "Join policy period to personal vehicle",
+        "tables": [
+          "pc_policyperiod",
+          "pc_personalvehicle"
+        ],
+        "join_type": "left join",
+        "join_condition": "pc_policyperiod.id = pc_personalvehicle.branchid"
+      },
+      {
+        "description": "Join policy period to vehicle driver",
+        "tables": [
+          "pc_policyperiod",
+          "pc_vehicledriver"
+        ],
+        "join_type": "left join",
+        "join_condition": "pc_policyperiod.id = pc_vehicledriver.branchid"
+      }
+    ]
+  },
+  "pc_vehicle_information": {
+    "HHTargetTable": "pc_vehicle_information",
+    "description": "Vehicle information with discounts, driver records, and postal codes. Enriched vehicle data for rating.",
+    "GWHSourceTables": [
+      "get_transactions",
+      "pc_personalvehicle",
+      "pc_vehicleclasscode",
+      "pctl_vehicletype",
+      "pctl_jurisdiction",
+      "pctl_vehicleprimaryuse",
+      "pctl_typeofuse_eco",
+      "pctl_ibcterritorycode_caa",
+      "pctl_class_caa",
+      "pctl_padriverrecord_caa",
+      "pctl_occdriverrecord_caa",
+      "pc_policylocation",
+      "pc_vehicledriver",
+      "pcx_vehicledriverdiscount_ext",
+      "pctl_premiumdiscounttypes_eco",
+      "pc_policycontactrole"
+    ],
+    "ETLColumn": [
+      {
+        "get_transactions.trans_id": "trans_id",
+        "get_transactions.trans_proc_dts": "trans_proc_dts",
+        "get_transactions.trans_eff_dt": "trans_eff_dt",
+        "get_transactions.pol_key": "pol_key",
+        "get_transactions.veh_key": "veh_key",
+        "pc_personalvehicle.model": "model",
+        "pc_personalvehicle.noofyrsaccidentfree": "noofyrsaccidentfree",
+        "pc_personalvehicle.noofyrsaccidentfreeocc": "noofyrsaccidentfreeocc",
+        "pc_personalvehicle.noofatfaultclaims": "noofatfaultclaims",
+        "pc_personalvehicle.purchasedate": "purchasedate",
+        "pc_personalvehicle.rsp_fl": "rsp_fl",
+        "pc_personalvehicle.annualmileage": "annualmileage",
+        "pc_personalvehicle.commutingmiles": "commutingmiles",
+        "pc_personalvehicle.vehiclenumber": "vehiclenumber",
+        "pc_personalvehicle.vin": "vin",
+        "pc_personalvehicle.vehiclecode": "vehiclecode",
+        "pctl_jurisdiction.typecode": "licensestate",
+        "pc_personalvehicle.businessusepercentage": "businessusepercentage",
+        "pctl_vehicleprimaryuse.name": "primaryuse",
+        "pctl_vehicletype.typecode": "vehicletype",
+        "pc_personalvehicle.year": "year",
+        "pctl_class_caa.name": "class",
+        "pctl_occdriverrecord_caa.typecode": "occdriverrecord",
+        "pc_personalvehicle.dcpd_rate_grp": "dcpd_rate_group",
+        "pc_personalvehicle.ab_rate_grp": "ab_rate_group",
+        "pc_personalvehicle.cl_rate_grp": "cl_rate_group",
+        "pc_personalvehicle.comp_rate_grp": "comp_rate_group",
+        "pctl_typeofuse_eco.typecode": "driverclass",
+        "pc_policylocation.postalcodeinternaldenorm": "postalcode",
+        "pcx_vehicledriverdiscount_ext.wintertire": "wintertire",
+        "pcx_vehicledriverdiscount_ext.wintertirediscfactor": "wintertirediscfactor",
+        "pc_personalvehicle.MultilineDiscFactor_CAA": "multilinediscfactor",
+        "pcx_vehicledriverdiscount_ext.multivehiclediscfactor": "multivehiclediscfactor",
+        "pc_personalvehicle.pa25yrclmfreeDiscFactor_caa": "pa25yrclmfreediscfactor",
+        "pc_personalvehicle.experiencedDrDiscFactor_CAA": "experienceddrdiscfactor",
+        "pcx_vehicledriverdiscount_ext.retireediscfactor": "retireediscfactor",
+        "pctl_ibcterritorycode_caa.typecode": "ibc_territorycode",
+        "pctl_padriverrecord_caa.typecode": "driverrecord",
+        "partitionDate": "partitionloaddate"
+      }
+    ],
+    "_join_conditions": [
+      {
+        "description": "Join get_transactions to personalvehicle with temporal alignment",
+        "tables": [
+          "get_transactions",
+          "pc_personalvehicle"
+        ],
+        "join_type": "left join",
+        "join_condition": "get_transactions.trans_id = pc_personalvehicle.branchid AND get_transactions.veh_key = pc_personalvehicle.fixedid AND get_transactions.trans_eff_dt >= pc_personalvehicle.effectivedate AND get_transactions.trans_eff_dt < pc_personalvehicle.expirationdate"
+      },
+      {
+        "description": "Join to vehicle postal code",
+        "tables": [
+          "get_transactions",
+          "pc_policylocation"
+        ],
+        "join_type": "left join",
+        "join_condition": "get_transactions.trans_id = pc_policylocation.branchid AND pc_personalvehicle.garagelocation = pc_policylocation.taxlocation AND get_transactions.trans_eff_dt >= pc_policylocation.effectivedate AND get_transactions.trans_eff_dt < pc_policylocation.expirationdate"
+      }
+    ],
+    "_column_dependencies": {
+      "licensestate": {
+        "description": "License state from type list. GWH column: licensestate -> HH column: licensestate",
+        "requires_joins": [
+          {
+            "table": "pctl_jurisdiction",
+            "join_type": "left join",
+            "join_condition": "pc_personalvehicle.licensestate = pctl_jurisdiction.id"
+          }
+        ],
+        "source_column": "pctl_jurisdiction.typecode",
+        "filter": "pctl_jurisdiction.deleted_dts is null"
+      },
+      "vehicletype": {
+        "description": "Vehicle type from type list. GWH column: vehicletype -> HH column: vehicletype",
+        "requires_joins": [
+          {
+            "table": "pctl_vehicletype",
+            "join_type": "left join",
+            "join_condition": "pc_personalvehicle.vehicletype = pctl_vehicletype.id"
+          }
+        ],
+        "source_column": "pctl_vehicletype.typecode",
+        "filter": "pctl_vehicletype.deleted_dts is null"
+      },
+      "primaryuse": {
+        "description": "Primary use from type list. GWH column: primaryuse -> HH column: primaryuse",
+        "requires_joins": [
+          {
+            "table": "pctl_vehicleprimaryuse",
+            "join_type": "left join",
+            "join_condition": "pc_personalvehicle.primaryuse = pctl_vehicleprimaryuse.id"
+          }
+        ],
+        "source_column": "pctl_vehicleprimaryuse.name",
+        "filter": "pctl_vehicleprimaryuse.deleted_dts is null"
+      },
+      "driverclass": {
+        "description": "Driver class from type list. GWH column: driverclass -> HH column: driverclass",
+        "requires_joins": [
+          {
+            "table": "pctl_typeofuse_eco",
+            "join_type": "left join",
+            "join_condition": "pc_personalvehicle.driverclass = pctl_typeofuse_eco.id"
+          }
+        ],
+        "source_column": "pctl_typeofuse_eco.typecode",
+        "filter": "pctl_typeofuse_eco.deleted_dts is null"
+      },
+      "wintertire": {
+        "description": "Winter tire discount from extension table. Requires joins to vehicle driver and discount tables",
+        "requires_joins": [
+          {
+            "table": "pc_vehicledriver",
+            "join_type": "left join",
+            "join_condition": "get_transactions.trans_id = pc_vehicledriver.branchid AND get_transactions.veh_key = pc_vehicledriver.vehicle"
+          },
+          {
+            "table": "pcx_vehicledriverdiscount_ext",
+            "join_type": "left join",
+            "join_condition": "pc_vehicledriver.fixedid = pcx_vehicledriverdiscount_ext.pavehicledriver"
+          },
+          {
+            "table": "pctl_premiumdiscounttypes_eco",
+            "join_type": "left join",
+            "join_condition": "pcx_vehicledriverdiscount_ext.discounttype = pctl_premiumdiscounttypes_eco.id AND pctl_premiumdiscounttypes_eco.typecode = 'WinterTires'"
+          }
+        ],
+        "source_column": "pctl_premiumdiscounttypes_eco.typecode",
+        "filter": "pctl_premiumdiscounttypes_eco.typecode = 'WinterTires'"
+      },
+      "retireediscfactor": {
+        "description": "Retiree discount factor from extension table",
+        "requires_joins": [
+          {
+            "table": "pc_vehicledriver",
+            "join_type": "left join",
+            "join_condition": "get_transactions.trans_id = pc_vehicledriver.branchid AND get_transactions.veh_key = pc_vehicledriver.vehicle"
+          },
+          {
+            "table": "pcx_vehicledriverdiscount_ext",
+            "join_type": "left join",
+            "join_condition": "pc_vehicledriver.fixedid = pcx_vehicledriverdiscount_ext.pavehicledriver"
+          },
+          {
+            "table": "pctl_premiumdiscounttypes_eco",
+            "join_type": "left join",
+            "join_condition": "pcx_vehicledriverdiscount_ext.discounttype = pctl_premiumdiscounttypes_eco.id AND pctl_premiumdiscounttypes_eco.typecode = 'Retiree'"
+          }
+        ],
+        "source_column": "pcx_vehicledriverdiscount_ext.discountpercentage",
+        "filter": "pctl_premiumdiscounttypes_eco.typecode = 'Retiree'"
+      }
+    }
+  },
+  "pc_driver_information": {
+    "HHTargetTable": "pc_driver_information",
+    "description": "Driver demographic and licensing information with convictions. Enriched driver data for rating.",
+    "GWHSourceTables": [
+      "get_transactions",
+      "pc_policycontactrole",
+      "pcx_padriverconviction_eco",
+      "pctl_convictioncategory_eco",
+      "pctl_policycontactrole",
+      "pctl_maritalstatus",
+      "pctl_jurisdiction",
+      "pctl_licenseclass_eco",
+      "pctl_numberofaccidents",
+      "pc_contact",
+      "pctl_contact",
+      "pctl_country",
+      "pctl_state",
+      "pctl_gendertype",
+      "pc_address"
+    ],
+    "ETLColumn": [
+      {
+        "get_transactions.trans_id": "trans_id",
+        "get_transactions.trans_proc_dts": "trans_proc_dts",
+        "get_transactions.trans_eff_dt": "trans_eff_dt",
+        "get_transactions.pol_key": "pol_key",
+        "get_transactions.pa_drvr_key": "pa_drvr_key",
+        "pctl_policycontactrole.typecode": "subtype",
+        "pctl_licenseclass_eco.typecode": "licenseclass",
+        "pctl_jurisdiction.typecode": "licensestateinternal",
+        "pctl_maritalstatus.typecode": "maritalstatus",
+        "pc_policycontactrole.licensenumberinternal": "licensenumberinternal",
+        "pc_policycontactrole.relationship": "relationship",
+        "pctl_numberofaccidents.typecode": "numberofaccidents",
+        "pctl_numberofaccidents.typecode": "numberofviolations",
+        "pctl_numberofaccidents.typecode": "numberofcriminal",
+        "pctl_numberofaccidents.typecode": "numberofmajor",
+        "count(pcx_padriverconviction_eco.id)": "numberofminor",
+        "pc_policycontactrole.drivertraining": "drivertraining",
+        "pc_policycontactrole.licenseddate": "licenseddate",
+        "pc_policycontactrole.yearslicensed": "yearslicensed",
+        "pctl_policycontactrole.typecode": "contacttype",
+        "pc_contact.firstname": "firstname",
+        "pc_contact.lastname": "lastname",
+        "pc_contact.middlename": "middlename",
+        "pc_contact.name": "name",
+        "pctl_gendertype.typecode": "gender",
+        "concat(pc_address.addressline1, pc_address.addressline2, pc_address.addressline3)": "address",
+        "pc_contact.dateofbirth": "dateofbirth",
+        "partitionDate": "partitionloaddate"
+      }
+    ],
+    "_column_dependencies": {
+      "subtype": {
+        "description": "Contact type from type list. GWH column: subtype -> HH column: subtype",
+        "requires_joins": [
+          {
+            "table": "pctl_policycontactrole",
+            "join_type": "left join",
+            "join_condition": "pc_policycontactrole.subtype = pctl_policycontactrole.id"
+          }
+        ],
+        "source_column": "pctl_policycontactrole.typecode",
+        "filter": "pctl_policycontactrole.typecode = 'PolicyDriver' AND pctl_policycontactrole.deleted_dts is null"
+      },
+      "licenseclass": {
+        "description": "License class from type list. GWH column: licenseclass_eco -> HH column: licenseclass",
+        "requires_joins": [
+          {
+            "table": "pctl_licenseclass_eco",
+            "join_type": "left join",
+            "join_condition": "pc_policycontactrole.licenseclass_eco = pctl_licenseclass_eco.id"
+          }
+        ],
+        "source_column": "pctl_licenseclass_eco.typecode",
+        "filter": "pctl_licenseclass_eco.deleted_dts is null"
+      },
+      "maritalstatus": {
+        "description": "Marital status from type list. GWH column: maritalstatusinternal -> HH column: maritalstatus",
+        "requires_joins": [
+          {
+            "table": "pctl_maritalstatus",
+            "join_type": "left join",
+            "join_condition": "pc_policycontactrole.maritalstatusinternal = pctl_maritalstatus.id"
+          }
+        ],
+        "source_column": "pctl_maritalstatus.typecode",
+        "filter": "pctl_maritalstatus.deleted_dts is null"
+      },
+      "numberofminor": {
+        "description": "Number of minor convictions from extension table",
+        "requires_joins": [
+          {
+            "table": "pcx_padriverconviction_eco",
+            "join_type": "inner join",
+            "join_condition": "pcx_padriverconviction_eco.policydriver = pc_policycontactrole.id"
+          },
+          {
+            "table": "pctl_convictioncategory_eco",
+            "join_type": "inner join",
+            "join_condition": "pctl_convictioncategory_eco.id = pcx_padriverconviction_eco.convictioncategory"
+          }
+        ],
+        "source_column": "count(pcx_padriverconviction_eco.id)",
+        "filter": "pctl_convictioncategory_eco.typecode = 'minor' AND pcx_padriverconviction_eco.forgiven_eco is false AND pcx_padriverconviction_eco.convictiondate >= current_date - interval '3 years'"
+      }
+    }
+  },
+  "pc_vehicle_driver_information": {
+    "HHTargetTable": "pc_vehicle_driver_information",
+    "description": "Vehicle-driver relationships for coverage analysis. Maps drivers to vehicles with relationship details.",
+    "GWHSourceTables": [
+      "get_transactions",
+      "pc_vehicledriver",
+      "pctl_vehicledriver",
+      "pctl_vehicledrivertype_caa",
+      "pctl_typeofoperator_eco",
+      "pctl_relationship"
+    ],
+    "ETLColumn": [
+      {
+        "get_transactions.trans_id": "trans_id",
+        "get_transactions.trans_proc_dts": "trans_proc_dts",
+        "get_transactions.trans_eff_dt": "trans_eff_dt",
+        "get_transactions.pol_key": "pol_key",
+        "get_transactions.veh_key": "veh_key",
+        "get_transactions.pa_veh_drvr_key": "pa_veh_drvr_key",
+        "get_transactions.pa_drvr_key": "pa_drvr_key",
+        "pctl_vehicledrivertype_caa.typecode": "vehicledrivertype",
+        "pctl_vehicledriver.typecode": "subtype",
+        "pc_vehicledriver.percentagedriven": "percentagedriven",
+        "pc_vehicledriver.firstchance": "firstchance",
+        "pc_vehicledriver.notratedoccdrivertypeon": "notratedoccdrivertypeon",
+        "pctl_relationship.typecode": "relationship",
+        "partitionDate": "partitionloaddate"
+      }
+    ],
+    "_column_dependencies": {
+      "vehicledrivertype": {
+        "description": "Vehicle driver type from type list. GWH column: vehicledrivertype -> HH column: vehicledrivertype. Can use either pctl_vehicledrivertype or pctl_typeofoperator_eco",
+        "requires_joins": [
+          {
+            "table": "pctl_vehicledrivertype_caa",
+            "join_type": "left join",
+            "join_condition": "pc_vehicledriver.vehicledrivertype = pctl_vehicledrivertype_caa.id",
+            "alternative": "pctl_typeofoperator_eco",
+            "alternative_condition": "pc_vehicledriver.vehicledrivertype = pctl_typeofoperator_eco.id"
+          }
+        ],
+        "source_column": "pctl_vehicledrivertype_caa.typecode OR pctl_typeofoperator_eco.typecode",
+        "filter": "pctl_vehicledrivertype_caa.deleted_dts is null OR pctl_typeofoperator_eco.deleted_dts is null"
+      },
+      "relationship": {
+        "description": "Relationship to insured from type list. GWH column: relationship -> HH column: relationship",
+        "requires_joins": [
+          {
+            "table": "pctl_relationship",
+            "join_type": "left join",
+            "join_condition": "pc_vehicledriver.relationship = pctl_relationship.id"
+          }
+        ],
+        "source_column": "pctl_relationship.typecode",
+        "filter": "pctl_relationship.deleted_dts is null"
+      }
+    }
+  },
+  "pc_fin_transactions_information": {
+    "HHTargetTable": "pc_fin_transactions_information",
+    "description": "Financial transaction information with costs and coverages. Premium charges and refunds with coverage matching.",
+    "GWHSourceTables": [
+      "get_transactions",
+      "pc_patransaction",
+      "pc_pacost",
+      "pctl_pacost",
+      "pc_personalvehiclecov",
+      "pc_personalautocov",
+      "pc_etlcovtermoption"
+    ],
+    "ETLColumn": [
+      {
+        "get_transactions.jobnumber": "jobnumber",
+        "get_transactions.job_id": "job_id",
+        "get_transactions.policyterm": "policyterm",
+        "get_transactions.trans_id": "trans_id",
+        "pc_pacost.fixedid": "cost_id",
+        "get_transactions.trans_type": "trans_type",
+        "get_transactions.trans_proc_dts": "trans_proc_dts",
+        "get_transactions.trans_eff_dt": "trans_eff_dt",
+        "pc_patransaction.effectivedate": "effectivedate",
+        "pc_patransaction.expirationdate": "expirationdate",
+        "get_transactions.pol_key": "pol_key",
+        "get_transactions.pol_effective_dt": "policy_effective_dt",
+        "get_transactions.pol_expiry_dt": "policy_expiry_dt",
+        "get_transactions.veh_key": "veh_key",
+        "get_transactions.pa_veh_drvr_key": "pa_veh_drvr_key",
+        "get_transactions.pa_drvr_key": "pa_drvr_key",
+        "pc_personalvehiclecov.patterncode": "covg_cd",
+        "pc_personalautocov.patterncode": "covg_cd",
+        "pc_pacost.standardamountbilling": "stdamount_billing",
+        "pc_pacost.standardtermamountbilling": "stdamount",
+        "pc_patransaction.amount": "actamount",
+        "pc_pacost.actualtermamountbilling": "actamount_billing",
+        "pc_etlcovtermoption.value": "deductamt",
+        "pctl_pacost.name": "costtype",
+        "get_transactions.agency_cd": "agency_cd"
+      }
+    ],
+    "_column_dependencies": {
+      "costtype": {
+        "description": "Cost type name from type list. GWH column: subtype -> HH column: costtype",
+        "requires_joins": [
+          {
+            "table": "pctl_pacost",
+            "join_type": "left join",
+            "join_condition": "pc_pacost.subtype = pctl_pacost.id"
+          }
+        ],
+        "source_column": "pctl_pacost.name",
+        "filter": "pctl_pacost.deleted_dts is null"
+      },
+      "deductamt": {
+        "description": "Deductible amount from coverage term option table",
+        "requires_joins": [
+          {
+            "table": "pc_etlcovtermoption",
+            "join_type": "left join",
+            "join_condition": "pc_personalvehiclecov.choiceterm1 = pc_etlcovtermoption.patternid OR pc_personalautocov.choiceterm1 = pc_etlcovtermoption.patternid"
+          }
+        ],
+        "source_column": "pc_etlcovtermoption.value",
+        "filter": "pc_etlcovtermoption.deleted_dts is null"
+      }
+    }
+  },
+  "pc_nonfin_transactions_information": {
+    "HHTargetTable": "pc_nonfin_transactions_information",
+    "description": "Non-financial transaction information. Coverage changes without premium impact.",
+    "GWHSourceTables": [
+      "get_transactions",
+      "pc_pacost",
+      "pctl_pacost",
+      "pc_personalvehiclecov",
+      "pc_personalautocov",
+      "pc_etlcovtermoption",
+      "pc_fin_transactions_information"
+    ],
+    "ETLColumn": [
+      {
+        "get_transactions.jobnumber": "jobnumber",
+        "get_transactions.job_id": "job_id",
+        "get_transactions.policyterm": "policyterm",
+        "get_transactions.trans_id": "trans_id",
+        "pc_pacost.fixedid": "cost_id",
+        "get_transactions.trans_type": "trans_type",
+        "get_transactions.trans_proc_dts": "trans_proc_dts",
+        "get_transactions.trans_eff_dt": "trans_eff_dt",
+        "get_transactions.trans_eff_dt": "effectivedate",
+        "get_transactions.pol_expiry_dt": "expirationdate",
+        "get_transactions.pol_key": "pol_key",
+        "get_transactions.pol_effective_dt": "policy_effective_dt",
+        "get_transactions.pol_expiry_dt": "policy_expiry_dt",
+        "get_transactions.veh_key": "veh_key",
+        "get_transactions.pa_veh_drvr_key": "pa_veh_drvr_key",
+        "get_transactions.pa_drvr_key": "pa_drvr_key",
+        "pc_personalvehiclecov.patterncode": "covg_cd",
+        "pc_personalautocov.patterncode": "covg_cd",
+        "pc_pacost.standardtermamountbilling": "stdamount",
+        "pc_pacost.standardamountbilling": "stdamount_billing",
+        "pc_pacost.actualamountbilling": "actamount",
+        "pc_pacost.actualtermamountbilling": "actamount_billing",
+        "pc_etlcovtermoption.value": "deductamt",
+        "get_transactions.agency_cd": "agency_cd",
+        "pctl_pacost.name": "costtype"
+      }
+    ],
+    "_column_dependencies": {
+      "costtype": {
+        "description": "Cost type name from type list. GWH column: subtype -> HH column: costtype",
+        "requires_joins": [
+          {
+            "table": "pctl_pacost",
+            "join_type": "left join",
+            "join_condition": "pc_pacost.subtype = pctl_pacost.id"
+          }
+        ],
+        "source_column": "pctl_pacost.name",
+        "filter": "pctl_pacost.deleted_dts is null"
+      },
+      "deductamt": {
+        "description": "Deductible amount from coverage term option table",
+        "requires_joins": [
+          {
+            "table": "pc_etlcovtermoption",
+            "join_type": "left join",
+            "join_condition": "pc_personalvehiclecov.choiceterm1 = pc_etlcovtermoption.patternid OR pc_personalautocov.choiceterm1 = pc_etlcovtermoption.patternid"
+          }
+        ],
+        "source_column": "pc_etlcovtermoption.value",
+        "filter": "pc_etlcovtermoption.deleted_dts is null"
+      }
+    }
+  }
+}

@@ -1,0 +1,1052 @@
+{
+  "ID": {
+    "gwh_column_name": "pc_job.id",
+    "confidence": 0.95,
+    "reason": "Direct match with pc_job.id"
+  },
+  "Internally": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "coreFinder": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "JobStarted": {
+    "gwh_column_name": "pc_job.createtime",
+    "confidence": 0.8,
+    "reason": "Possible match with pc_job.createtime based on field description"
+  },
+  "New": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "NewlyImported": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ProcessType": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Contingency": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "CreateTime": {
+    "gwh_column_name": "pc_job.createtime",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "CreateUser": {
+    "gwh_column_name": "pc_job.createuserid",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "Frozen": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "FrozenSet": {
+    "gwh_column_name": "pc_policyperiod.frozensetid",
+    "confidence": 0.8,
+    "reason": "Match found in pc_policyperiod table"
+  },
+  "UpdateUser": {
+    "gwh_column_name": "pc_job.updateuserid",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "FormPattern": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found"
+  },
+  "JobType": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found"
+  },
+  "AccountSyncingEnabled": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found"
+  },
+  "AccountSyncingIsDateAware": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found"
+  },
+  "AckContainer_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found"
+  },
+  "AllActivities": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "AllAssigned": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "AllOpenActivities": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "AmountPaid": {
+    "gwh_column_name": "pc_patransaction.amount",
+    "confidence": 0.8,
+    "reason": "Partial match with pc_patransaction table"
+  },
+  "AppEventSyncStatus": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ApplicationMajorVersion": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ApplicationMinorVersion": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ArchiveDate": {
+    "gwh_column_name": "pc_policyperiod.archivedate",
+    "confidence": 0.95,
+    "reason": "Direct match found in retrieved_reference_chunks"
+  },
+  "ArchivedEntityPurgeDate": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found in retrieved_reference_chunks"
+  },
+  "ArchiveFailure": {
+    "gwh_column_name": "pc_policyperiod.archivefailureid",
+    "confidence": 0.95,
+    "reason": "Direct match found in retrieved_reference_chunks"
+  },
+  "ArchiveFailureDetails": {
+    "gwh_column_name": "pc_policyperiod.archivefailuredetailsid",
+    "confidence": 0.95,
+    "reason": "Direct match found in retrieved_reference_chunks"
+  },
+  "ArchiveSchemaInfo": {
+    "gwh_column_name": "pc_policyperiod.archivescheminfo",
+    "confidence": 0.95,
+    "reason": "Direct match found in PolicyPeriod table"
+  },
+  "ArchiveState": {
+    "gwh_column_name": "pc_policyperiod.archivestate",
+    "confidence": 0.95,
+    "reason": "Direct match found in PolicyPeriod table"
+  },
+  "BCMessageSentTimestamp_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in provided reference chunks"
+  },
+  "CloseDate": {
+    "gwh_column_name": "pc_job.closedate",
+    "confidence": 0.95,
+    "reason": "Direct match with pc_job table"
+  },
+  "Complete": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in the provided reference chunks"
+  },
+  "ContingencyInitiator": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in the provided reference chunks"
+  },
+  "CreatedByPostBindWF_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in the provided reference chunks"
+  },
+  "CurrentRoleAssignment": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in the provided reference chunks"
+  },
+  "DateQuoteNeeded": {
+    "gwh_column_name": "pc_job.datequoteneeded",
+    "confidence": 0.95,
+    "reason": "Direct match with pc_job table"
+  },
+  "Description": {
+    "gwh_column_name": "pc_job.description",
+    "confidence": 0.95,
+    "reason": "Direct match with pc_job table"
+  },
+  "DHMessageSentTimestamp_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in Guidewire tables"
+  },
+  "DHMessageStatus_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in Guidewire tables"
+  },
+  "DigitalEmailUrl_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in Guidewire tables"
+  },
+  "Represents": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in Guidewire tables"
+  },
+  "DiscountImpliedPolicyChange": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found in Guidewire tables"
+  },
+  "DisplayStatus": {
+    "gwh_column_name": "pc_job.status",
+    "confidence": 0.8,
+    "reason": "The retrieved reference chunks contain job status information, which is likely related to the DisplayStatus field."
+  },
+  "DisplayType": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No clear mapping could be found for the DisplayType field."
+  },
+  "Documents": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No clear mapping could be found for the Documents field."
+  },
+  "EarlyFraudDetection_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No clear mapping could be found for the EarlyFraudDetection_ECO field."
+  },
+  "ExcludedFromArchive": {
+    "gwh_column_name": "pc_policyperiod.excludedfromarchive",
+    "confidence": 0.9,
+    "reason": "The retrieved reference chunks contain a clear mapping for the ExcludedFromArchive field to the pc_policyperiod table."
+  },
+  "ExcludeReason": {
+    "gwh_column_name": "pc_policyperiod.excludereason",
+    "confidence": 0.9,
+    "reason": "The retrieved reference chunks contain a clear mapping for the ExcludeReason field to the pc_policyperiod table."
+  },
+  "ExtensionsVersion": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "finder": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Icon": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "IncludeDownPayments": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "InvoiceItemFilterType": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "IsJobStartedInDigital_Ext": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "JOBADDED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "JOBCHANGED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "JobGroup": {
+    "gwh_column_name": "pc_job.jobgroup",
+    "confidence": 0.8,
+    "reason": "Matching field name and description"
+  },
+  "JobNumber": {
+    "gwh_column_name": "pc_job.jobnumber",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "JobNumberDenorm": {
+    "gwh_column_name": "pc_job.jobnumberdenorm",
+    "confidence": 0.9,
+    "reason": "Matching field name and description"
+  },
+  "JOBPURGED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "JOBREMOVED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "LatestPeriod": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ManualMigrationJob_ECO": {
+    "gwh_column_name": "pc_job.policychangetype",
+    "confidence": 0.8,
+    "reason": "Manual migration job type is likely related to policy change type"
+  },
+  "MaxNumberOfQuotes": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "MaxNumberOfSideBySideQuotes": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "MigrationJob": {
+    "gwh_column_name": "pc_job.policychangetype",
+    "confidence": 0.8,
+    "reason": "Migration job is likely related to policy change type"
+  },
+  "MigrationJobInfo_Ext": {
+    "gwh_column_name": "pc_job.jobnumber",
+    "confidence": 0.7,
+    "reason": "Migration job information is likely related to job number"
+  },
+  "NewTerm": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "NextPurgeCheckDate": {
+    "gwh_column_name": "pc_job.nextpurgecheckdate",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "NotRequiredReason_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "The": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "NotRequiredReasonDesc_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "OOSJob": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "PublicIDOfRoot": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "PurgeStatus": {
+    "gwh_column_name": "pc_job.purgestatus",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "QuoteGroupRequestID": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "QuotingClient_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RedistributePayments": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "restrictors": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RestV1_CCPolicySystemId": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RestV1_IncludeGraphActivities": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RestV1_JobRolesId": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RestV1_JobVersionParam": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RestV1_Period": {
+    "gwh_column_name": "pc_policyperiod.period",
+    "confidence": 0.8,
+    "reason": "Possible match with pc_policyperiod table"
+  },
+  "RestV1_ReportingTrendSynopsis": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RestV1_SortedActivities": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "RestV1_SortedRoleAssignments": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ResultingBoundPeriod": {
+    "gwh_column_name": "pc_policyperiod.boundperiod",
+    "confidence": 0.9,
+    "reason": "Possible match with pc_policyperiod table"
+  },
+  "SelectedVersion": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "SETUPDIGITALACCOUNT_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "SideBySide": {
+    "gwh_column_name": "pc_job.sidebyside",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "SubmissionWithRenewalTermsJob_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Subtype": {
+    "gwh_column_name": "pc_job.subtype",
+    "confidence": 0.95,
+    "reason": "Direct match"
+  },
+  "SuppressDocumentPrinting_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "SuppressDocuments_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "types": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Underwriter": {
+    "gwh_column_name": "pc_policycontactrole.preferredunderwriterid",
+    "confidence": 0.8,
+    "reason": "Possible match with underwriter ID"
+  },
+  "UPDATECUSTOMERSCORE_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "VersionString": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Viewable": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "WithdrawalReason_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ActivePeriods": {
+    "gwh_column_name": "pc_policyperiod.periodid",
+    "confidence": 0.8,
+    "reason": "ActivePeriods likely refers to the policy periods associated with a job, which are stored in the pc_policyperiod table."
+  },
+  "Activities": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No clear match found for Activities in the provided reference chunks."
+  },
+  "AppliedOilTankRevisedTerms": {
+    "gwh_column_name": "pc_policyperiod.revisedterms",
+    "confidence": 0.7,
+    "reason": "AppliedOilTankRevisedTerms seems related to revised terms on a policy, which could be stored in the pc_policyperiod table."
+  },
+  "AppliedRevisedTerms_ECO": {
+    "gwh_column_name": "pc_policyperiod.revisedterms",
+    "confidence": 0.7,
+    "reason": "Similar to AppliedOilTankRevisedTerms, this field likely refers to revised terms on a policy, stored in the pc_policyperiod table."
+  },
+  "MVRApplicationStatuses_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No clear match found for MVRApplicationStatuses_ECO in the provided reference chunks."
+  },
+  "Notes": {
+    "gwh_column_name": "pc_job.notes",
+    "confidence": 0.9,
+    "reason": "Notes are often associated with a job, and the pc_job table is a likely place to store such information."
+  },
+  "Periods": {
+    "gwh_column_name": "pc_policyperiod.periodid",
+    "confidence": 0.8,
+    "reason": "Similar to ActivePeriods, Periods likely refers to the policy periods associated with a job, stored in the pc_policyperiod table."
+  },
+  "RevisedTerms_ECO": {
+    "gwh_column_name": "pc_policyperiod.revisedterms",
+    "confidence": 0.7,
+    "reason": "RevisedTerms_ECO seems related to revised terms on a policy, which could be stored in the pc_policyperiod table."
+  },
+  "RoleAssignments": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No clear match found for RoleAssignments in the provided reference chunks."
+  },
+  "StandaloneLettersRevisedTerms_Ext": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "UpFrontPayments": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Account": {
+    "gwh_column_name": "pc_policyperiod.accountlocation",
+    "confidence": 0.8,
+    "reason": "Possible match with account location"
+  },
+  "AmountSum": {
+    "gwh_column_name": "pc_patransaction.amount",
+    "confidence": 0.9,
+    "reason": "Possible match with transaction amount"
+  },
+  "FirstJobDate": {
+    "gwh_column_name": "pc_job.createtime",
+    "confidence": 0.8,
+    "reason": "Possible match with job creation time"
+  },
+  "LastJobDate": {
+    "gwh_column_name": "pc_job.closedate",
+    "confidence": 0.8,
+    "reason": "Possible match with job close date"
+  },
+  "Name": {
+    "gwh_column_name": "pc_contact.name",
+    "confidence": 0.9,
+    "reason": "Possible match with contact name"
+  },
+  "NumJobs": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Jobs": {
+    "gwh_column_name": "pc_job.jobnumber",
+    "confidence": 0.5,
+    "reason": "Possible match based on context"
+  },
+  "Letter": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ForeignEntity": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Owner": {
+    "gwh_column_name": "pc_policycontactrole.subtype",
+    "confidence": 0.5,
+    "reason": "Possible match based on context"
+  },
+  "Active": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found, but possibly related to pc_policycontactrole table"
+  },
+  "AssignedByUser": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found in the provided reference chunks."
+  },
+  "AssignedGroup": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found in the provided reference chunks."
+  },
+  "AssignedQueue": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found in the provided reference chunks."
+  },
+  "Either": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found in the provided reference chunks."
+  },
+  "AssignedUser": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No direct match found in the provided reference chunks."
+  },
+  "AssignedUserWithUpdate": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ASSIGNMENTADDED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ASSIGNMENTCHANGED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "AssignmentDate": {
+    "gwh_column_name": "pc_job.assignmentdate",
+    "confidence": 0.8,
+    "reason": "Similar field name in pc_job table"
+  },
+  "ASSIGNMENTREMOVED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "AssignmentRole": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "AssignmentStatus": {
+    "gwh_column_name": "pc_job.assignmentstatus",
+    "confidence": 0.8,
+    "reason": "Similar field name in pc_job table"
+  },
+  "Date": {
+    "gwh_column_name": "pc_job.date",
+    "confidence": 0.8,
+    "reason": "Similar field name in pc_job table"
+  },
+  "PreviousQueue": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "PreviousUser": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Role": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "User": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "UserID": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "AutoDelete": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "BasedOnEffectiveDate": {
+    "gwh_column_name": "",
+    "confidence": 0.5,
+    "reason": "No direct match, but possible relation to effective date fields"
+  },
+  "DisableFormsInference": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "DisableRating": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "DisableSynchronization": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "IsManualMigration_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ReplacementCostInflated_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "UpdatePayload": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "A": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "LastEvalTime": {
+    "gwh_column_name": "pc_policyperiod.editeffectivedate",
+    "confidence": 0.8,
+    "reason": "Similar to transaction effective date"
+  },
+  "Period": {
+    "gwh_column_name": "pc_policyperiod.periodstart",
+    "confidence": 0.9,
+    "reason": "Matches policy period start date"
+  },
+  "PolicyHold": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "LastUpdateTime": {
+    "gwh_column_name": "pc_job.updatetime",
+    "confidence": 0.95,
+    "reason": "Direct match with pc_job.updatetime"
+  },
+  "NumRetries": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Priority": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ProcessHistory": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ProcessHistoryID": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "QueueType": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Status": {
+    "gwh_column_name": "pc_policyperiod.status",
+    "confidence": 0.8,
+    "reason": "Match found with pc_policyperiod.status"
+  },
+  "Target": {
+    "gwh_column_name": "pc_policy.id",
+    "confidence": 0.6,
+    "reason": "Possible match with pc_policy.id or pc_policyperiod.id"
+  },
+  "LoadCommandID": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No clear match found"
+  },
+  "PolicyHoldRule": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ActualSchedule": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "ConfigSchedule": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "NextTime": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "No match found"
+  },
+  "Version": {
+    "gwh_column_name": "pc_policylocation.beanversion",
+    "confidence": 0.8,
+    "reason": "Partial match with beanversion in pc_policylocation table"
+  },
+  "BPCPolicyRecord": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "JOBUSERROLEASSIGNMENTREMOVED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "Retired": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "CheckedOutBy": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "denorm": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "ChannelType_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "Comments": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "RetiredValue": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "Attempts": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "Job": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PrimaryInsuredNameDenorm": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "ServerId": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "CurrentAssignment": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "GroupID": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "ProducerChangeSource_Ext": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "JOBUSERROLEASSIGNMENTCHANGED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "CanCopyCoverages": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PortfolioTransferJob_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "AvailableSince": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "AvailableSinceAsLong": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "UpdateTime": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "BusinessCreationTime": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PreviousGroup": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "Policy": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "JOBUSERROLEASSIGNMENTADDED_EVENT": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "CreationTime": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PolicyTerm": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PolicyNumberOrJobNumber": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "AvailableSinceAsDate": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PublicID": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "campaignCode_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "Exception": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PrimaryInsuredName": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "Group": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "CanUpdatePeriodDates": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "TYPE": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PlatformMinorVersion": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "BCMessageStatus_ECO": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PlatformMajorVersion": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "ArchivePartition": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  },
+  "PendingReindex": {
+    "gwh_column_name": "",
+    "confidence": 0.0,
+    "reason": "Field not returned by model - added with empty mapping"
+  }
+}

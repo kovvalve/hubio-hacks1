@@ -1,0 +1,305 @@
+
+
+```text
+# Master Mapping Guide – Client → Guidewire → Hubio Hub
+
+## 0. Purpose
+
+This guide explains how to map **client data dictionary fields** into:
+
+1. **Guidewire-normalized (GWH) tables** (`pc_*` tables), and then
+2. From those GWH tables into **Hubio Hub (HH) columns**.
+
+The mapping is always:
+
+  Client field → Guidewire `pc_* table.field` → Hubio Hub `table.field`
+
+
+## 1. Client data dictionary layer
+
+The client data dictionary is provided as a CSV (e.g., `JOB_fields.csv`) with columns:
+
+- `field_name`
+  - Client’s original field / column name.
+  - This is an **immutable identifier**:
+    - Do NOT change case, remove underscores, or alter spelling.
+    - In all outputs, `client_field` must be exactly equal to `field_name`.
+
+- `definition`
+  - Free-text business definition of the field.
+  - Used to infer domain: policy, vehicle, driver, transaction, coverage, cost, etc.
+
+- `is_virtual_property`
+  - Indicates whether the field is a **virtual property** (derived or computed).
+  - Examples:
+    - Expressions combining multiple stored fields.
+    - Calculated metrics not stored directly in a table.
+
+### 1.1 Virtual property rule
+
+- If `is_virtual_property = true`:
+  - Do **not** map this field to Guidewire or HH.
+  - Do **not** send it to the LLM.
+  - Do **not** output it in the JSON mapping result.
+
+- Only fields where `is_virtual_property = false` are candidates for mapping.
+
+### 1.2 System metadata fields (_PROP and _DYNPROP)
+
+- Fields ending with `_PROP` or `_DYNPROP` are **system metadata/property accessor fields** in Guidewire systems.
+- These are **not actual business data fields** and should be treated as virtual properties.
+- Characteristics:
+  - They typically have **no descriptions** (empty `definition` field).
+  - They are property accessors that reference the same underlying data as their base field.
+  - They create duplicate mappings (e.g., `ID` → `pc_job.id` and `ID_PROP` → `pc_job.id`).
+- **Rule**: 
+  - Do **not** include fields ending with `_PROP` or `_DYNPROP` in your mapping output.
+  - Do **not** return JSON entries for these fields.
+  - These fields should be completely excluded from the final mapping results (both CSV and JSON outputs).
+  - Only return mappings for actual business data fields, not system metadata fields.
+
+
+## 2. Guidewire-normalized (GWH) layer
+
+This layer is the **canonical Guidewire schema** (normalized `pc_*` tables). Examples relevant to JOB/premium:
+
+- Core policy and job tables:
+  - `pc_job`
+  - `pc_policy`
+  - `pc_policyperiod`
+
+- Risk entities:
+  - `pc_personalvehicle`
+  - `pc_vehicledriver`
+  - `pc_policycontactrole`
+
+- Financials:
+  - `pc_pacost` (costs, premiums)
+  - `pc_patransaction` (transactions)
+
+- Coverages:
+  - `pc_personalvehiclecov`
+  - `pc_personalautocov`
+
+- Type lists / lookup tables:
+  - `pctl_job`, `pctl_policyperiodstatus`, `pctl_pacost`, etc.
+
+The file **`pc_raw_to_gwh_column_mapping.json`** describes how raw/normalized client columns can map into these `pc_*` tables and fields.
+
+### 2.1 Examples of important GWH fields
+
+- **Job / policy / period**
+
+  - `pc_job.jobnumber`
+  - `pc_job.id`
+  - `pc_job.policyterm`
+  - `pc_policy.id`
+  - `pc_policyperiod.id`
+  - `pc_policyperiod.policyid`
+  - `pc_policyperiod.policynumber`
+  - `pc_policyperiod.periodstart`
+  - `pc_policyperiod.periodend`
+  - `pc_policyperiod.editeffectivedate` (transaction effective date)
+  - `pc_policyperiod.pol_key` (policy surrogate key)
+
+- **Vehicle / driver**
+
+  - `pc_personalvehicle.id`, `pc_personalvehicle.fixedid`, `pc_personalvehicle.branchid`
+  - `pc_vehicledriver.id`, `pc_vehicledriver.fixedid`, `pc_vehicledriver.branchid`
+  - `pc_vehicledriver.personalvehicle`, `pc_vehicledriver.policydriver`
+  - `pc_personalvehicle.model`, `pc_personalvehicle.year`, `pc_personalvehicle.vin`
+  - Rating attributes: `pc_personalvehicle.dcpd_rate_grp`, `ab_rate_grp`, `cl_rate_grp`, `comp_rate_grp`
+
+- **Financials**
+
+  - `pc_patransaction.id`
+  - `pc_patransaction.branchid`
+  - `pc_patransaction.pacost`
+  - `pc_patransaction.amount`
+  - `pc_patransaction.effectivedate`, `pc_patransaction.expirationdate`
+  - `pc_pacost.id`, `pc_pacost.fixedid`, `pc_pacost.subtype`
+  - `pc_pacost.personalvehiclecov`, `pc_pacost.personalautocov`
+  - `pc_pacost.standardamountbilling`
+  - `pc_pacost.standardtermamountbilling`
+  - `pc_pacost.actualtermamountbilling`
+
+- **Coverage**
+
+  - `pc_personalvehiclecov.patterncode`
+  - `pc_personalautocov.patterncode`
+  - `pc_personalvehiclecov.effectivedate`, `expirationdate`
+
+
+## 3. Hubio Hub (HH) layer
+
+Hubio Hub is the downstream, reporting-optimized schema. Its structure is defined in **`gwh_to_hh_column_mapping.json`** and **`hh_columns.json`**, which specify:
+
+- HH target tables (e.g. `get_transactions`, `pc_fin_transactions_information`).
+- GWH source tables and fields.
+- Column-level mappings from GWH to HH.
+
+Examples of HH tables and their GWH sources: :contentReference[oaicite:1]{index=1}
+
+- `get_transactions`
+  - “Transaction identification and policy period information.”
+  - Sources: `pc_job`, `pc_policy`, `pc_policyperiod`, `pc_personalvehicle`, `pc_vehicledriver`, etc.
+  - Example mappings:
+    - `pc_job.jobnumber` → `get_transactions.jobnumber`
+    - `pc_policyperiod.id` → `get_transactions.trans_id`
+    - `pc_policyperiod.policynumber` → `get_transactions.policynumber`
+    - `pc_policyperiod.periodstart` → `get_transactions.pol_effective_dt`
+    - `pc_policyperiod.periodend` → `get_transactions.pol_expiry_dt`
+    - `pc_policyperiod.editeffectivedate` → `get_transactions.trans_eff_dt`
+    - `pc_personalvehicle.fixedid` → `get_transactions.veh_key`
+
+- `pc_fin_transactions_information`
+  - “Financial transaction information with costs and coverages.”
+  - Sources: `get_transactions`, `pc_patransaction`, `pc_pacost`, `pc_personalvehiclecov`, `pc_personalautocov`, etc.
+  - Example mappings:
+    - `get_transactions.trans_id` → `pc_fin_transactions_information.trans_id`
+    - `pc_pacost.fixedid` → `pc_fin_transactions_information.cost_id`
+    - `pc_personalvehiclecov.patterncode` / `pc_personalautocov.patterncode` → `pc_fin_transactions_information.covg_cd`
+    - `pc_pacost.standardamountbilling` → `pc_fin_transactions_information.stdamount_billing`
+    - `pc_pacost.standardtermamountbilling` → `pc_fin_transactions_information.stdamount`
+    - `pc_pacost.actualtermamountbilling` → `pc_fin_transactions_information.actamount_billing`
+    - `pc_patransaction.amount` → `pc_fin_transactions_information.actamount`
+
+- `pc_vehicle_information`
+  - Vehicle attributes by transaction and `veh_key`.
+
+- `pc_driver_information`
+  - Driver attributes by transaction and `pa_drvr_key`.
+
+- `pc_vehicle_driver_information`
+  - Vehicle–driver relationship per transaction (who drives which vehicle, how much, etc.).
+
+These JSON structures are the **source of truth** for GWH→HH mappings.
+
+
+## 4. Two-step mapping logic
+
+For each non-virtual client field:
+
+> Step 1: Interpret the client field.  
+> Step 2: Map to a Guidewire `pc_* table.field`.  
+> Step 3: From that GWH field, derive the HH `table.field`.
+
+### 4.1 Step 1 – Interpret the client field
+
+Using `field_name` + `definition`, identify:
+
+- **Domain / subject area**
+  - Job-level: submission, quote, bind, issue.
+  - Policy-level: entire policy term.
+  - Vehicle-level: specific vehicle on the policy.
+  - Driver-level: specific driver.
+  - Coverage-level: coverage line or option.
+  - Cost-level: premium/fee/charge/refund line.
+  - Transaction-level: change to the policy at a point in time.
+
+- **Grain**
+  - One value per:
+    - job
+    - policy period
+    - vehicle
+    - driver
+    - coverage
+    - cost line
+    - transaction
+
+- **Semantic type**
+  - Identifier: job number, policy number, vehicle key, driver key, coverage code.
+  - Date: policy effective, policy expiry, transaction effective, cancellation date, etc.
+  - Monetary: written premium, term premium, billed premium, fees, taxes, surcharges.
+  - Classification / code: coverage code, cost type, territory, usage type, driver record, etc.
+  - Status / reason: job status, cancellation reason, quote status.
+
+This interpretation guides which `pc_*` table is appropriate and which keys it should align with (e.g. job vs. vehicle vs. cost grain).
+
+
+### 4.2 Step 2 – Map to a Guidewire `pc_* table.field`
+
+Choose a **single best GWH candidate** following these patterns:
+
+- **Job / policy identifiers**
+  - Client fields resembling job IDs or submission numbers:
+    - e.g. `JobNumber`, `JOB_NUMBER` → `pc_job.jobnumber`.
+  - Policy numbers:
+    - e.g. `PolicyNumber`, `POL_NUM` → `pc_policyperiod.policynumber`.
+  - Policy surrogate keys:
+    - e.g. `PolicyKey` → `pc_policyperiod.pol_key`.
+
+- **Policy dates**
+  - Policy effective date:
+    - `pc_policyperiod.periodstart` (policy start).
+  - Policy expiry date:
+    - `pc_policyperiod.periodend`.
+  - Transaction effective date:
+    - `pc_policyperiod.editeffectivedate`.
+
+- **Premium / financial amounts**
+  - Written amount at transaction level:
+    - per cost line: `pc_pacost.standardamountbilling`.
+  - Written term amount:
+    - `pc_pacost.standardtermamountbilling`.
+  - Actual billed term amount:
+    - `pc_pacost.actualtermamountbilling`.
+  - Signed transaction amount:
+    - `pc_patransaction.amount`.
+
+- **Coverage code**
+  - Vehicle or policy coverage code:
+    - `pc_personalvehiclecov.patterncode` or `pc_personalautocov.patterncode`.
+
+- **Vehicle / driver attributes**
+  - VIN, model, year:
+    - `pc_personalvehicle.vin`, `pc_personalvehicle.model`, `pc_personalvehicle.year`.
+  - Rate groups:
+    - `pc_personalvehicle.dcpd_rate_grp`, `ab_rate_grp`, `cl_rate_grp`, `comp_rate_grp`.
+
+If no reasonable GWH field can be identified, prefer:
+
+- `guidewire_field = null`
+- `hubio_mapped_field = null`
+
+instead of guessing.
+
+
+### 4.3 Step 3 – Map GWH to HH
+
+Once a GWH mapping is selected (e.g. `pc_pacost.standardamountbilling`), use **`gwh_to_hh_column_mapping.json` + `hh_columns.json`** to derive the HH mapping.
+
+Typical patterns:
+
+- `pc_job.jobnumber` → `get_transactions.jobnumber`
+- `pc_policyperiod.id` → `get_transactions.trans_id`
+- `pc_policyperiod.policynumber` → `get_transactions.policynumber`
+- `pc_policyperiod.periodstart` → `get_transactions.pol_effective_dt`
+- `pc_policyperiod.periodend` → `get_transactions.pol_expiry_dt`
+- `pc_policyperiod.editeffectivedate` → `get_transactions.trans_eff_dt`
+- `pc_personalvehicle.fixedid` → `get_transactions.veh_key`
+
+- `pc_pacost.standardamountbilling` → `pc_fin_transactions_information.stdamount_billing`
+- `pc_pacost.standardtermamountbilling` → `pc_fin_transactions_information.stdamount`
+- `pc_pacost.actualtermamountbilling` → `pc_fin_transactions_information.actamount_billing`
+- `pc_patransaction.amount` → `pc_fin_transactions_information.actamount`
+- `pc_personalvehiclecov.patterncode` or `pc_personalautocov.patterncode` → `pc_fin_transactions_information.covg_cd`
+
+If the GWH field is **not present** in the JSON mapping or the HH mapping is ambiguous:
+
+- It is acceptable to set:
+  - `guidewire_field = "<pc_* table.field>"`
+  - `hubio_mapped_field = null`.
+
+
+## 5. Output schema for the RAG system
+
+For each **non-virtual** client field, the mapping system must eventually produce:
+
+```json
+{
+  "client_field": "<exact field_name from the CSV>",
+  "guidewire_field": "<pc_* table.field or null>",
+  "hubio_mapped_field": "<HH table.field or null>",
+  "confidence_level": 0.0
+}

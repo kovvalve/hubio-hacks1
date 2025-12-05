@@ -1,0 +1,211 @@
+client_field_name,gwh_column_name,hh_column_name,confidence,reason
+ID,pc_job.id,pc_job.id,0.95,Direct match with pc_job.id
+Internally,,,0.0,No match found
+coreFinder,,,0.0,No match found
+JobStarted,pc_job.createtime,pc_job.createtime,0.95,Possible match with pc_job.createtime based on field description
+New,,,0.0,No match found
+NewlyImported,,,0.0,No match found
+ProcessType,,,0.0,No match found
+Contingency,,,0.0,No match found
+CreateTime,pc_job.createtime,pc_job.createtime,0.95,Direct match
+CreateUser,pc_job.createuserid,pc_job.createuserid,0.95,Direct match
+Frozen,,,0.0,No match found
+FrozenSet,pc_policyperiod.frozensetid,pc_policyperiod.frozensetid,0.95,Match found in pc_policyperiod table
+UpdateUser,pc_job.updateuserid,pc_job.updateuserid,0.95,Direct match
+FormPattern,,,0.0,No direct match found
+JobType,,,0.0,No direct match found
+AccountSyncingEnabled,,,0.0,No direct match found
+AccountSyncingIsDateAware,,,0.0,No direct match found
+AckContainer_ECO,,,0.0,No direct match found
+AllActivities,,,0.0,No match found
+AllAssigned,,,0.0,No match found
+AllOpenActivities,,,0.0,No match found
+AmountPaid,pc_patransaction.amount,pc_patransaction.amount,0.95,Partial match with pc_patransaction table
+AppEventSyncStatus,,,0.0,No match found
+ApplicationMajorVersion,,,0.0,No match found
+ApplicationMinorVersion,,,0.0,No match found
+ArchiveDate,pc_policyperiod.archivedate,pc_policyperiod.archivedate,0.95,Direct match found in retrieved_reference_chunks
+ArchivedEntityPurgeDate,,,0.0,No direct match found in retrieved_reference_chunks
+ArchiveFailure,pc_policyperiod.archivefailureid,pc_policyperiod.archivefailureid,0.95,Direct match found in retrieved_reference_chunks
+ArchiveFailureDetails,pc_policyperiod.archivefailuredetailsid,pc_policyperiod.archivefailuredetailsid,0.95,Direct match found in retrieved_reference_chunks
+ArchiveSchemaInfo,pc_policyperiod.archivescheminfo,pc_policyperiod.archivescheminfo,0.95,Direct match found in PolicyPeriod table
+ArchiveState,pc_policyperiod.archivestate,pc_policyperiod.archivestate,0.95,Direct match found in PolicyPeriod table
+BCMessageSentTimestamp_ECO,,,0.0,No match found in provided reference chunks
+CloseDate,pc_job.closedate,pc_job.closedate,0.95,Direct match with pc_job table
+Complete,,,0.0,No match found in the provided reference chunks
+ContingencyInitiator,,,0.0,No match found in the provided reference chunks
+CreatedByPostBindWF_ECO,,,0.0,No match found in the provided reference chunks
+CurrentRoleAssignment,,,0.0,No match found in the provided reference chunks
+DateQuoteNeeded,pc_job.datequoteneeded,pc_job.datequoteneeded,0.95,Direct match with pc_job table
+Description,pc_job.description,pc_job.description,0.95,Direct match with pc_job table
+DHMessageSentTimestamp_ECO,,,0.0,No match found in Guidewire tables
+DHMessageStatus_ECO,,,0.0,No match found in Guidewire tables
+DigitalEmailUrl_ECO,,,0.0,No match found in Guidewire tables
+Represents,,,0.0,No match found in Guidewire tables
+DiscountImpliedPolicyChange,,,0.0,No match found in Guidewire tables
+DisplayStatus,pc_job.status,,0.8,"The retrieved reference chunks contain job status information, which is likely related to the DisplayStatus field."
+DisplayType,,,0.0,No clear mapping could be found for the DisplayType field.
+Documents,,,0.0,No clear mapping could be found for the Documents field.
+EarlyFraudDetection_ECO,,,0.0,No clear mapping could be found for the EarlyFraudDetection_ECO field.
+ExcludedFromArchive,pc_policyperiod.excludedfromarchive,pc_policyperiod.excludedfromarchive,0.95,The retrieved reference chunks contain a clear mapping for the ExcludedFromArchive field to the pc_policyperiod table.
+ExcludeReason,pc_policyperiod.excludereason,pc_policyperiod.excludereason,0.95,The retrieved reference chunks contain a clear mapping for the ExcludeReason field to the pc_policyperiod table.
+ExtensionsVersion,,,0.0,No match found
+finder,,,0.0,No match found
+Icon,,,0.0,No match found
+IncludeDownPayments,,,0.0,No match found
+InvoiceItemFilterType,,,0.0,No match found
+IsJobStartedInDigital_Ext,,,0.0,No match found
+JOBADDED_EVENT,,,0.0,No match found
+JOBCHANGED_EVENT,,,0.0,No match found
+JobGroup,pc_job.jobgroup,,0.8,Matching field name and description
+JobNumber,pc_job.jobnumber,,0.95,Direct match
+JobNumberDenorm,pc_job.jobnumberdenorm,pc_job.jobnumberdenorm,0.95,Matching field name and description
+JOBPURGED_EVENT,,,0.0,No match found
+JOBREMOVED_EVENT,,,0.0,No match found
+LatestPeriod,,,0.0,No match found
+ManualMigrationJob_ECO,pc_job.policychangetype,pc_job.policychangetype,0.8,Manual migration job type is likely related to policy change type
+MaxNumberOfQuotes,,,0.0,No match found
+MaxNumberOfSideBySideQuotes,,,0.0,No match found
+MigrationJob,pc_job.policychangetype,pc_job.policychangetype,0.8,Migration job is likely related to policy change type
+MigrationJobInfo_Ext,pc_job.jobnumber,pc_job.jobnumber,0.9,Migration job information is likely related to job number
+NewTerm,,,0.0,No match found
+NextPurgeCheckDate,pc_job.nextpurgecheckdate,pc_job.nextpurgecheckdate,0.95,Direct match
+NotRequiredReason_ECO,,,0.0,No match found
+The,,,0.0,No match found
+NotRequiredReasonDesc_ECO,,,0.0,No match found
+OOSJob,,,0.0,No match found
+PublicIDOfRoot,,,0.0,No match found
+PurgeStatus,pc_job.purgestatus,pc_job.purgestatus,0.95,Direct match
+QuoteGroupRequestID,,,0.0,No match found
+QuotingClient_ECO,,,0.0,No match found
+RedistributePayments,,,0.0,No match found
+restrictors,,,0.0,No match found
+RestV1_CCPolicySystemId,,,0.0,No match found
+RestV1_IncludeGraphActivities,,,0.0,No match found
+RestV1_JobRolesId,,,0.0,No match found
+RestV1_JobVersionParam,,,0.0,No match found
+RestV1_Period,pc_policyperiod.period,pc_policyperiod.period,0.8,Possible match with pc_policyperiod table
+RestV1_ReportingTrendSynopsis,,,0.0,No match found
+RestV1_SortedActivities,,,0.0,No match found
+RestV1_SortedRoleAssignments,,,0.0,No match found
+ResultingBoundPeriod,pc_policyperiod.boundperiod,pc_policyperiod.boundperiod,0.9,Possible match with pc_policyperiod table
+SelectedVersion,,,0.0,No match found
+SETUPDIGITALACCOUNT_EVENT,,,0.0,No match found
+SideBySide,pc_job.sidebyside,pc_job.sidebyside,0.95,Direct match
+SubmissionWithRenewalTermsJob_ECO,,,0.0,No match found
+Subtype,pc_job.subtype,pc_policycontactrole.subtype,0.95,Direct match
+SuppressDocumentPrinting_ECO,,,0.0,No match found
+SuppressDocuments_ECO,,,0.0,No match found
+types,,,0.0,No match found
+Underwriter,pc_policycontactrole.preferredunderwriterid,pc_policycontactrole.preferredunderwriterid,0.95,Possible match with underwriter ID
+UPDATECUSTOMERSCORE_EVENT,,,0.0,No match found
+VersionString,,,0.0,No match found
+Viewable,,,0.0,No match found
+WithdrawalReason_ECO,,,0.0,No match found
+ActivePeriods,pc_policyperiod.periodid,pc_policyperiod.periodid,0.8,"ActivePeriods likely refers to the policy periods associated with a job, which are stored in the pc_policyperiod table."
+Activities,,,0.0,No clear match found for Activities in the provided reference chunks.
+AppliedOilTankRevisedTerms,pc_policyperiod.revisedterms,pc_policyperiod.revisedterms,0.9,"AppliedOilTankRevisedTerms seems related to revised terms on a policy, which could be stored in the pc_policyperiod table."
+AppliedRevisedTerms_ECO,pc_policyperiod.revisedterms,pc_policyperiod.revisedterms,0.9,"Similar to AppliedOilTankRevisedTerms, this field likely refers to revised terms on a policy, stored in the pc_policyperiod table."
+MVRApplicationStatuses_ECO,,,0.0,No clear match found for MVRApplicationStatuses_ECO in the provided reference chunks.
+Notes,pc_job.notes,pc_job.notes,0.95,"Notes are often associated with a job, and the pc_job table is a likely place to store such information."
+Periods,pc_policyperiod.periodid,pc_policyperiod.periodid,0.8,"Similar to ActivePeriods, Periods likely refers to the policy periods associated with a job, stored in the pc_policyperiod table."
+RevisedTerms_ECO,pc_policyperiod.revisedterms,pc_policyperiod.revisedterms,0.95,"RevisedTerms_ECO seems related to revised terms on a policy, which could be stored in the pc_policyperiod table."
+RoleAssignments,,,0.0,No clear match found for RoleAssignments in the provided reference chunks.
+StandaloneLettersRevisedTerms_Ext,,,0.0,No match found
+UpFrontPayments,,,0.0,No match found
+Account,pc_policyperiod.accountlocation,pc_policyperiod.accountlocation,0.95,Possible match with account location
+AmountSum,pc_patransaction.amount,pc_patransaction.amount,0.95,Possible match with transaction amount
+FirstJobDate,pc_job.createtime,pc_job.createtime,0.95,Possible match with job creation time
+LastJobDate,pc_job.closedate,pc_job.closedate,0.95,Possible match with job close date
+Name,pc_contact.name,pc_contact.name,0.95,Possible match with contact name
+NumJobs,,,0.0,No match found
+Jobs,pc_job.jobnumber,pc_job.jobnumber,0.95,Possible match based on context
+Letter,,,0.0,No match found
+ForeignEntity,,,0.0,No match found
+Owner,pc_policycontactrole.subtype,pc_policycontactrole.subtype,0.8,Possible match based on context
+Active,,,0.0,"No match found, but possibly related to pc_policycontactrole table"
+AssignedByUser,,,0.0,No direct match found in the provided reference chunks.
+AssignedGroup,,,0.0,No direct match found in the provided reference chunks.
+AssignedQueue,,,0.0,No direct match found in the provided reference chunks.
+Either,,,0.0,No direct match found in the provided reference chunks.
+AssignedUser,,,0.0,No direct match found in the provided reference chunks.
+AssignedUserWithUpdate,,,0.0,No match found
+ASSIGNMENTADDED_EVENT,,,0.0,No match found
+ASSIGNMENTCHANGED_EVENT,,,0.0,No match found
+AssignmentDate,pc_job.assignmentdate,pc_job.assignmentdate,0.95,Similar field name in pc_job table
+ASSIGNMENTREMOVED_EVENT,,,0.0,No match found
+AssignmentRole,,,0.0,No match found
+AssignmentStatus,pc_job.assignmentstatus,pc_job.assignmentstatus,0.95,Similar field name in pc_job table
+Date,pc_job.date,pc_job.date,0.95,Similar field name in pc_job table
+PreviousQueue,,,0.0,No match found
+PreviousUser,,,0.0,No match found
+Role,,,0.0,No match found
+User,,,0.0,No match found
+UserID,,,0.0,No match found
+AutoDelete,,,0.0,No match found
+BasedOnEffectiveDate,,,0.5,"No direct match, but possible relation to effective date fields"
+DisableFormsInference,,,0.0,No match found
+DisableRating,,,0.0,No match found
+DisableSynchronization,,,0.0,No match found
+IsManualMigration_ECO,,,0.0,No match found
+ReplacementCostInflated_ECO,,,0.0,No match found
+UpdatePayload,,,0.0,No match found
+A,,,0.0,No match found
+LastEvalTime,pc_policyperiod.editeffectivedate,pc_policyperiod.editeffectivedate,0.8,Similar to transaction effective date
+Period,pc_policyperiod.periodstart,pc_policyperiod.periodstart,0.9,Matches policy period start date
+PolicyHold,,,0.0,No match found
+LastUpdateTime,pc_job.updatetime,pc_job.updatetime,0.9,Direct match with pc_job.updatetime
+NumRetries,,,0.0,No match found
+Priority,,,0.0,No match found
+ProcessHistory,,,0.0,No match found
+ProcessHistoryID,,,0.0,No match found
+QueueType,,,0.0,No match found
+Status,pc_policyperiod.status,pc_policyperiod.status,0.95,Match found with pc_policyperiod.status
+Target,pc_policy.id,pc_policy.id,0.95,Possible match with pc_policy.id or pc_policyperiod.id
+LoadCommandID,,,0.0,No clear match found
+PolicyHoldRule,,,0.0,No match found
+ActualSchedule,,,0.0,No match found
+ConfigSchedule,,,0.0,No match found
+NextTime,,,0.0,No match found
+Version,pc_policylocation.beanversion,pc_policylocation.beanversion,0.95,Partial match with beanversion in pc_policylocation table
+BPCPolicyRecord,,,0.0,Field not returned by model - added with empty mapping
+JOBUSERROLEASSIGNMENTREMOVED_EVENT,,,0.0,Field not returned by model - added with empty mapping
+Retired,,,0.0,Field not returned by model - added with empty mapping
+CheckedOutBy,,,0.0,Field not returned by model - added with empty mapping
+denorm,,,0.0,Field not returned by model - added with empty mapping
+ChannelType_ECO,,,0.0,Field not returned by model - added with empty mapping
+Comments,,,0.0,Field not returned by model - added with empty mapping
+RetiredValue,,,0.0,Field not returned by model - added with empty mapping
+Attempts,,,0.0,Field not returned by model - added with empty mapping
+Job,,,0.0,Field not returned by model - added with empty mapping
+PrimaryInsuredNameDenorm,,,0.0,Field not returned by model - added with empty mapping
+ServerId,,,0.0,Field not returned by model - added with empty mapping
+CurrentAssignment,,,0.0,Field not returned by model - added with empty mapping
+GroupID,,,0.0,Field not returned by model - added with empty mapping
+ProducerChangeSource_Ext,,,0.0,Field not returned by model - added with empty mapping
+JOBUSERROLEASSIGNMENTCHANGED_EVENT,,,0.0,Field not returned by model - added with empty mapping
+CanCopyCoverages,,,0.0,Field not returned by model - added with empty mapping
+PortfolioTransferJob_ECO,,,0.0,Field not returned by model - added with empty mapping
+AvailableSince,,,0.0,Field not returned by model - added with empty mapping
+AvailableSinceAsLong,,,0.0,Field not returned by model - added with empty mapping
+UpdateTime,,,0.0,Field not returned by model - added with empty mapping
+BusinessCreationTime,,,0.0,Field not returned by model - added with empty mapping
+PreviousGroup,,,0.0,Field not returned by model - added with empty mapping
+Policy,,,0.0,Field not returned by model - added with empty mapping
+JOBUSERROLEASSIGNMENTADDED_EVENT,,,0.0,Field not returned by model - added with empty mapping
+CreationTime,,,0.0,Field not returned by model - added with empty mapping
+PolicyTerm,,,0.0,Field not returned by model - added with empty mapping
+PolicyNumberOrJobNumber,,,0.0,Field not returned by model - added with empty mapping
+AvailableSinceAsDate,,,0.0,Field not returned by model - added with empty mapping
+PublicID,,,0.0,Field not returned by model - added with empty mapping
+campaignCode_ECO,,,0.0,Field not returned by model - added with empty mapping
+Exception,,,0.0,Field not returned by model - added with empty mapping
+PrimaryInsuredName,,,0.0,Field not returned by model - added with empty mapping
+Group,,,0.0,Field not returned by model - added with empty mapping
+CanUpdatePeriodDates,,,0.0,Field not returned by model - added with empty mapping
+TYPE,,,0.0,Field not returned by model - added with empty mapping
+PlatformMinorVersion,,,0.0,Field not returned by model - added with empty mapping
+BCMessageStatus_ECO,,,0.0,Field not returned by model - added with empty mapping
+PlatformMajorVersion,,,0.0,Field not returned by model - added with empty mapping
+ArchivePartition,,,0.0,Field not returned by model - added with empty mapping
+PendingReindex,,,0.0,Field not returned by model - added with empty mapping

@@ -1,0 +1,867 @@
+Field Name,Field Description
+ID,
+Internally,
+coreFinder,
+ID_DYNPROP,
+ID_PROP,
+JobStarted,The timestamp in UTC when the job was started
+JOBSTARTED_PROP,
+New,
+NewlyImported,
+ProcessType,The batch process
+PROCESSTYPE_PROP,
+PublicID,
+ID,
+PUBLICID_DYNPROP,
+PUBLICID_PROP,
+ServerId,The server ID
+SERVERID_PROP,
+TYPE,
+ID,
+Internally,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+BEANVERSION_PROP,
+Contingency,
+CONTINGENCY_PROP,
+coreFinder,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+ID_PROP,
+Job,
+JOB_PROP,
+New,
+NewlyImported,
+PublicID,
+ID,
+PUBLICID_PROP,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+TYPE,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+ID,
+Internally,
+BEANVERSION_PROP,
+coreFinder,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+FormPattern,The form pattern containing this job
+FORMPATTERN_PROP,
+ID_PROP,
+JobType,The job's type
+JOBTYPE_PROP,
+New,
+NewlyImported,
+PublicID,
+ID,
+PUBLICID_PROP,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+TYPE,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+ID,
+Internally,
+AccountSyncingEnabled,
+AccountSyncingIsDateAware,
+AckContainer_ECO,
+ACKCONTAINER_ECO_PROP,
+ACTIVITIES_PROP,
+AllActivities,
+AllAssigned,
+AllOpenActivities,
+AmountPaid,
+AppEventSyncStatus,Indicates the synchronization status of the entity instance with respect to App Events. A null value means that it is unknown and essentially unsynchronized.
+APPEVENTSYNCSTATUS_DYNPROP,
+APPEVENTSYNCSTATUS_PROP,
+ApplicationMajorVersion,
+ApplicationMinorVersion,
+ArchiveDate,When archiving was attempted on the root. Null if we never attempted to archive it.
+ARCHIVEDATE_DYNPROP,
+ARCHIVEDATE_PROP,
+ArchivedEntityPurgeDate,Date when archived entity will be eligible for Purge
+ARCHIVEDENTITYPURGEDATE_DYNPROP,
+ARCHIVEDENTITYPURGEDATE_PROP,
+ArchiveFailure,Short version of the reason for a failure to archive
+ARCHIVEFAILURE_DYNPROP,
+ARCHIVEFAILURE_PROP,
+ArchiveFailureDetails,Full details of archive failure
+ARCHIVEFAILUREDETAILS_DYNPROP,
+ARCHIVEFAILUREDETAILS_PROP,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+ArchiveSchemaInfo,Schema version at which the root was archived or null if it was not archived
+ARCHIVESCHEMAINFO_DYNPROP,
+ARCHIVESCHEMAINFO_PROP,
+ArchiveState,The archive state of the graph
+ARCHIVESTATE_DYNPROP,
+ARCHIVESTATE_PROP,
+BCMessageSentTimestamp_ECO,Deprecated
+BCMESSAGESENTTIMESTAMP_ECO_PROP,
+BCMessageStatus_ECO,Deprecated
+BCMESSAGESTATUS_ECO_PROP,
+BEANVERSION_PROP,
+BPCPolicyRecord,"If non null, this represents the Bulk Producer Change policy record with which this job is associated"
+BPCPOLICYRECORD_PROP,
+campaignCode_ECO,
+CAMPAIGNCODE_ECO_PROP,
+CanCopyCoverages,
+CanUpdatePeriodDates,
+ChannelType_ECO,Identifies the chanel
+CHANNELTYPE_ECO_PROP,
+CloseDate,Date and time when this job was closed.
+CLOSEDATE_PROP,
+Complete,
+ContingencyInitiator,
+CONTINGENCYINITIATOR_PROP,
+CONTINGENCYINITIATORARRAY_PROP,
+coreFinder,
+CreatedByPostBindWF_ECO,
+CREATEDBYPOSTBINDWF_ECO_PROP,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+CurrentRoleAssignment,
+DateQuoteNeeded,Return DateQuoteNeeded for submission jobs
+Description,Extended description of this job which may include the reason this job was started.
+DESCRIPTION_PROP,
+DHMessageSentTimestamp_ECO,Deprecated
+DHMESSAGESENTTIMESTAMP_ECO_PROP,
+DHMessageStatus_ECO,Deprecated
+DHMESSAGESTATUS_ECO_PROP,
+DigitalEmailUrl_ECO,
+Represents,
+DIGITALEMAILURL_ECO_PROP,
+DiscountImpliedPolicyChange,
+DisplayStatus,Return a string representation of the job status
+DisplayType,
+Documents,
+EarlyFraudDetection_ECO,Next step for Sonnet Policy in Fraud check Workflow
+EARLYFRAUDDETECTION_ECO_PROP,
+ExcludedFromArchive,Indicate if this entity should be excluded from archiving
+EXCLUDEDFROMARCHIVE_DYNPROP,
+EXCLUDEDFROMARCHIVE_PROP,
+ExcludeReason,"Reason for excluding or skipping the entity from archiving. If the ExcludeFromArchive bit is set, this gives the reason for excluding. Else, if this is not null, it is the reason for skipping."
+EXCLUDEREASON_DYNPROP,
+EXCLUDEREASON_PROP,
+ExtensionsVersion,
+finder,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+Icon,
+ID_PROP,
+IncludeDownPayments,Shows down payments for payment plans
+INCLUDEDOWNPAYMENTS_PROP,
+InvoiceItemFilterType,InvoiceItem filter type for payment plans
+INVOICEITEMFILTERTYPE_PROP,
+IsJobStartedInDigital_Ext,
+ISJOBSTARTEDINDIGITAL_EXT_PROP,
+JOBADDED_EVENT,
+JOBCHANGED_EVENT,
+JobGroup,The group to which this job belongs.
+JOBGROUP_PROP,
+JobNumber,The unique identifier for this job.
+JOBNUMBER_PROP,
+JobNumberDenorm,denorm field for The unique identifier for this job.
+JOBNUMBERDENORM_PROP,
+JOBPOLICYPERIODARRAY_PROP,
+JOBPURGED_EVENT,
+JOBREMOVED_EVENT,
+LatestPeriod,
+ManualMigrationJob_ECO,Returns true if this job is either a manual migration renewal or a manual renewal created from within Guidewire or if the Policy Source is CICS
+MaxNumberOfQuotes,
+MaxNumberOfSideBySideQuotes,
+MigrationJob,Is this a migration job or a manual renewal created from within Guidewire
+MigrationJobInfo_Ext,Job information for Data Migration as well as the Manual Renewals created from within Guidewire
+MIGRATIONJOBINFO_EXT_PROP,
+MIGRATIONJOBINFO_EXTARRAY_PROP,
+MVRAPPLICATIONSTATUSES_ECO_PROP,
+New,
+NewlyImported,
+NewTerm,
+NextPurgeCheckDate,"The date to next evaluate this Job for purging. If null, purging should be checked at the next opportunity"
+NEXTPURGECHECKDATE_PROP,
+NOTES_PROP,
+NotRequiredReason_ECO,
+The,
+NOTREQUIREDREASON_ECO_PROP,
+NotRequiredReasonDesc_ECO,The free form text describing why a policy job was not taken by the user.
+NOTREQUIREDREASONDESC_ECO_PROP,
+OOSJob,
+PendingReindex,Indicate that the archived entity is pending for re-indexing
+PENDINGREINDEX_DYNPROP,
+PENDINGREINDEX_PROP,
+PERIODS_PROP,
+PlatformMajorVersion,
+PlatformMinorVersion,
+Policy,The Policy this Job applies to.
+POLICY_PROP,
+PolicyNumberOrJobNumber,Returns the PolicyNumber if assigned or the JobNumber otherwise
+PolicyTerm,
+POLICYTERM_PROP,
+PortfolioTransferJob_ECO,Job identify to be type of Portfolio transfer
+PORTFOLIOTRANSFERJOB_ECO_PROP,
+PrimaryInsuredName,
+The,
+PRIMARYINSUREDNAME_PROP,
+PrimaryInsuredNameDenorm,
+denorm,
+PRIMARYINSUREDNAMEDENORM_PROP,
+ProducerChangeSource_Ext,The source of the job
+PRODUCERCHANGESOURCE_EXT_PROP,
+PublicID,
+ID,
+PUBLICID_PROP,
+PublicIDOfRoot,
+PurgeStatus,Purge status of the job.
+PURGESTATUS_PROP,
+QuoteGroupRequestID,"Identifies all jobs that were created as part of the same account quoting request. For example, all jobs in a digital shoppoing cart plus implied policy changes"
+QUOTEGROUPREQUESTID_PROP,
+QuotingClient_ECO,Identify the Client associated with the Job
+QUOTINGCLIENT_ECO_PROP,
+RedistributePayments,Payment handling during payment plan change
+REDISTRIBUTEPAYMENTS_PROP,
+restrictors,
+RestV1_CCPolicySystemId,
+RestV1_IncludeGraphActivities,
+RestV1_JobRolesId,
+RestV1_JobVersionParam,
+RestV1_Period,
+RestV1_ReportingTrendSynopsis,
+RestV1_SortedActivities,
+RestV1_SortedRoleAssignments,
+ResultingBoundPeriod,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+REVISEDTERMS_ECO_PROP,
+ROLEASSIGNMENTS_PROP,
+SelectedVersion,
+The,
+SELECTEDVERSION_PROP,
+SETUPDIGITALACCOUNT_EVENT,
+SideBySide,True if Side By Side Quoting has been set up for this job.
+SIDEBYSIDE_PROP,
+SubmissionWithRenewalTermsJob_ECO,Returns true if this job is a submission with renewal terms
+Subtype,Identifies a particular subtype within a supertype table; each subtype of a supertype has its own unique subtype value
+SUBTYPE_PROP,
+SuppressDocumentPrinting_ECO,Flag that identifies if document printing should be suppressed
+SUPPRESSDOCUMENTPRINTING_ECO_PROP,
+SuppressDocuments_ECO,
+SUPPRESSDOCUMENTS_ECO_PROP,
+TYPE,
+types,
+Underwriter,
+UPDATECUSTOMERSCORE_EVENT,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+UPFRONTPAYMENTS_PROP,
+VersionString,
+Viewable,
+WithdrawalReason_ECO,
+WITHDRAWALREASON_ECO_PROP,
+ActivePeriods,
+Activities,Activities associated with this job
+AppliedOilTankRevisedTerms,Returns revised terms that applied changes on the policy
+AppliedRevisedTerms_ECO,Returns revised terms that applied changes on the policy
+MVRApplicationStatuses_ECO,
+Notes,Notes associated with this Job.
+Periods,Set of PolicyPeriods associated with this job.
+RevisedTerms_ECO,
+RoleAssignments,Role Assignments for this job.
+StandaloneLettersRevisedTerms_Ext,Returns revised terms that applied changes on the policy
+UpFrontPayments,
+ID,
+Internally,
+AccountSyncingEnabled,
+AccountSyncingIsDateAware,
+AckContainer_ECO,
+ACKCONTAINER_ECO_PROP,
+ACTIVITIES_PROP,
+AllActivities,
+AllAssigned,
+AllOpenActivities,
+AmountPaid,
+AppEventSyncStatus,Indicates the synchronization status of the entity instance with respect to App Events. A null value means that it is unknown and essentially unsynchronized.
+APPEVENTSYNCSTATUS_DYNPROP,
+APPEVENTSYNCSTATUS_PROP,
+ApplicationMajorVersion,
+ApplicationMinorVersion,
+ArchiveDate,When archiving was attempted on the root. Null if we never attempted to archive it.
+ARCHIVEDATE_DYNPROP,
+ARCHIVEDATE_PROP,
+ArchivedEntityPurgeDate,Date when archived entity will be eligible for Purge
+ARCHIVEDENTITYPURGEDATE_DYNPROP,
+ARCHIVEDENTITYPURGEDATE_PROP,
+ArchiveFailure,Short version of the reason for a failure to archive
+ARCHIVEFAILURE_DYNPROP,
+ARCHIVEFAILURE_PROP,
+ArchiveFailureDetails,Full details of archive failure
+ARCHIVEFAILUREDETAILS_DYNPROP,
+ARCHIVEFAILUREDETAILS_PROP,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+ArchiveSchemaInfo,Schema version at which the root was archived or null if it was not archived
+ARCHIVESCHEMAINFO_DYNPROP,
+ARCHIVESCHEMAINFO_PROP,
+ArchiveState,The archive state of the graph
+ARCHIVESTATE_DYNPROP,
+ARCHIVESTATE_PROP,
+BCMessageSentTimestamp_ECO,Deprecated
+BCMESSAGESENTTIMESTAMP_ECO_PROP,
+BCMessageStatus_ECO,Deprecated
+BCMESSAGESTATUS_ECO_PROP,
+BEANVERSION_PROP,
+BPCPolicyRecord,"If non null, this represents the Bulk Producer Change policy record with which this job is associated"
+BPCPOLICYRECORD_PROP,
+campaignCode_ECO,
+CAMPAIGNCODE_ECO_PROP,
+CanCopyCoverages,
+CanUpdatePeriodDates,
+ChannelType_ECO,Identifies the chanel
+CHANNELTYPE_ECO_PROP,
+CloseDate,Date and time when this job was closed.
+CLOSEDATE_PROP,
+Complete,
+ContingencyInitiator,
+CONTINGENCYINITIATOR_PROP,
+CONTINGENCYINITIATORARRAY_PROP,
+coreFinder,
+CreatedByPostBindWF_ECO,
+CREATEDBYPOSTBINDWF_ECO_PROP,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+CurrentRoleAssignment,
+DateQuoteNeeded,Return DateQuoteNeeded for submission jobs
+Description,Extended description of this job which may include the reason this job was started.
+DESCRIPTION_PROP,
+DHMessageSentTimestamp_ECO,Deprecated
+DHMESSAGESENTTIMESTAMP_ECO_PROP,
+DHMessageStatus_ECO,Deprecated
+DHMESSAGESTATUS_ECO_PROP,
+DigitalEmailUrl_ECO,
+Represents,
+DIGITALEMAILURL_ECO_PROP,
+DiscountImpliedPolicyChange,
+DisplayStatus,Return a string representation of the job status
+DisplayType,
+Documents,
+EarlyFraudDetection_ECO,Next step for Sonnet Policy in Fraud check Workflow
+EARLYFRAUDDETECTION_ECO_PROP,
+ExcludedFromArchive,Indicate if this entity should be excluded from archiving
+EXCLUDEDFROMARCHIVE_DYNPROP,
+EXCLUDEDFROMARCHIVE_PROP,
+ExcludeReason,"Reason for excluding or skipping the entity from archiving. If the ExcludeFromArchive bit is set, this gives the reason for excluding. Else, if this is not null, it is the reason for skipping."
+EXCLUDEREASON_DYNPROP,
+EXCLUDEREASON_PROP,
+ExtensionsVersion,
+finder,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+Icon,
+ID_PROP,
+IncludeDownPayments,Shows down payments for payment plans
+INCLUDEDOWNPAYMENTS_PROP,
+InvoiceItemFilterType,InvoiceItem filter type for payment plans
+INVOICEITEMFILTERTYPE_PROP,
+IsJobStartedInDigital_Ext,
+ISJOBSTARTEDINDIGITAL_EXT_PROP,
+JOBADDED_EVENT,
+JOBCHANGED_EVENT,
+JobGroup,The group to which this job belongs.
+JOBGROUP_PROP,
+JobNumber,The unique identifier for this job.
+JOBNUMBER_PROP,
+JobNumberDenorm,denorm field for The unique identifier for this job.
+JOBNUMBERDENORM_PROP,
+JOBPOLICYPERIODARRAY_PROP,
+JOBPURGED_EVENT,
+JOBREMOVED_EVENT,
+LatestPeriod,
+ManualMigrationJob_ECO,Returns true if this job is either a manual migration renewal or a manual renewal created from within Guidewire or if the Policy Source is CICS
+MaxNumberOfQuotes,
+MaxNumberOfSideBySideQuotes,
+MigrationJob,Is this a migration job or a manual renewal created from within Guidewire
+MigrationJobInfo_Ext,Job information for Data Migration as well as the Manual Renewals created from within Guidewire
+MIGRATIONJOBINFO_EXT_PROP,
+MIGRATIONJOBINFO_EXTARRAY_PROP,
+MVRAPPLICATIONSTATUSES_ECO_PROP,
+New,
+NewlyImported,
+NewTerm,
+NextPurgeCheckDate,"The date to next evaluate this Job for purging. If null, purging should be checked at the next opportunity"
+NEXTPURGECHECKDATE_PROP,
+NOTES_PROP,
+NotRequiredReason_ECO,
+The,
+NOTREQUIREDREASON_ECO_PROP,
+NotRequiredReasonDesc_ECO,The free form text describing why a policy job was not taken by the user.
+NOTREQUIREDREASONDESC_ECO_PROP,
+OOSJob,
+PendingReindex,Indicate that the archived entity is pending for re-indexing
+PENDINGREINDEX_DYNPROP,
+PENDINGREINDEX_PROP,
+PERIODS_PROP,
+PlatformMajorVersion,
+PlatformMinorVersion,
+Policy,The Policy this Job applies to.
+POLICY_PROP,
+PolicyNumberOrJobNumber,Returns the PolicyNumber if assigned or the JobNumber otherwise
+PolicyTerm,
+POLICYTERM_PROP,
+PortfolioTransferJob_ECO,Job identify to be type of Portfolio transfer
+PORTFOLIOTRANSFERJOB_ECO_PROP,
+PrimaryInsuredName,
+The,
+PRIMARYINSUREDNAME_PROP,
+PrimaryInsuredNameDenorm,
+denorm,
+PRIMARYINSUREDNAMEDENORM_PROP,
+ProducerChangeSource_Ext,The source of the job
+PRODUCERCHANGESOURCE_EXT_PROP,
+PublicID,
+ID,
+PUBLICID_PROP,
+PublicIDOfRoot,
+PurgeStatus,Purge status of the job.
+PURGESTATUS_PROP,
+QuoteGroupRequestID,"Identifies all jobs that were created as part of the same account quoting request. For example, all jobs in a digital shoppoing cart plus implied policy changes"
+QUOTEGROUPREQUESTID_PROP,
+QuotingClient_ECO,Identify the Client associated with the Job
+QUOTINGCLIENT_ECO_PROP,
+RedistributePayments,Payment handling during payment plan change
+REDISTRIBUTEPAYMENTS_PROP,
+restrictors,
+RestV1_CCPolicySystemId,
+RestV1_IncludeGraphActivities,
+RestV1_JobRolesId,
+RestV1_JobVersionParam,
+RestV1_Period,
+RestV1_ReportingTrendSynopsis,
+RestV1_SortedActivities,
+RestV1_SortedRoleAssignments,
+ResultingBoundPeriod,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+REVISEDTERMS_ECO_PROP,
+ROLEASSIGNMENTS_PROP,
+SelectedVersion,
+The,
+SELECTEDVERSION_PROP,
+SETUPDIGITALACCOUNT_EVENT,
+SideBySide,True if Side By Side Quoting has been set up for this job.
+SIDEBYSIDE_PROP,
+SubmissionWithRenewalTermsJob_ECO,Returns true if this job is a submission with renewal terms
+Subtype,Identifies a particular subtype within a supertype table; each subtype of a supertype has its own unique subtype value
+SUBTYPE_PROP,
+SuppressDocumentPrinting_ECO,Flag that identifies if document printing should be suppressed
+SUPPRESSDOCUMENTPRINTING_ECO_PROP,
+SuppressDocuments_ECO,
+SUPPRESSDOCUMENTS_ECO_PROP,
+TYPE,
+types,
+Underwriter,
+UPDATECUSTOMERSCORE_EVENT,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+UPFRONTPAYMENTS_PROP,
+VersionString,
+Viewable,
+WithdrawalReason_ECO,
+WITHDRAWALREASON_ECO_PROP,
+ActivePeriods,
+Activities,Activities associated with this job
+AppliedOilTankRevisedTerms,Returns revised terms that applied changes on the policy
+AppliedRevisedTerms_ECO,Returns revised terms that applied changes on the policy
+MVRApplicationStatuses_ECO,
+Notes,Notes associated with this Job.
+Periods,Set of PolicyPeriods associated with this job.
+RevisedTerms_ECO,
+RoleAssignments,Role Assignments for this job.
+StandaloneLettersRevisedTerms_Ext,Returns revised terms that applied changes on the policy
+UpFrontPayments,
+ID,
+Internally,
+Account,The account of this job group.
+ACCOUNT_PROP,
+AmountSum,"The transaction amount sum for all active, validly rated, jobs in this group."
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+BEANVERSION_PROP,
+coreFinder,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+FirstJobDate,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+ID_PROP,
+LastJobDate,
+Name,The name of this group.
+NAME_PROP,
+New,
+NewlyImported,
+NumJobs,
+PublicID,
+ID,
+PUBLICID_PROP,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+Subtype,Identifies a particular subtype within a supertype table; each subtype of a supertype has its own unique subtype value
+SUBTYPE_PROP,
+TYPE,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+Jobs,
+ID,
+Internally,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+BEANVERSION_DYNPROP,
+BEANVERSION_PROP,
+coreFinder,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+ID_PROP,
+Job,The associated Job.
+JOB_PROP,
+Letter,The associated Letter.
+LETTER_PROP,
+New,
+NewlyImported,
+PublicID,
+ID,
+PUBLICID_PROP,
+TYPE,
+ID,
+Internally,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+BEANVERSION_DYNPROP,
+BEANVERSION_PROP,
+coreFinder,
+ForeignEntity,
+FOREIGNENTITY_PROP,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+ID_PROP,
+New,
+NewlyImported,
+Owner,
+OWNER_PROP,
+PublicID,
+ID,
+PUBLICID_PROP,
+TYPE,
+JobType,"The job type for which this lookup applies, or null if the lookup is not restricted by job type"
+JOBTYPE_DYNPROP,
+TYPE,
+ID,
+Internally,
+Active,Indicates whether the user is active in this role assignment.
+ACTIVE_PROP,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+AssignedByUser,User who assigned this entity.
+ASSIGNEDBYUSER_PROP,
+AssignedGroup,Group to which this entity is assigned; null if none assigned
+ASSIGNEDGROUP_PROP,
+AssignedQueue,
+Either,
+ASSIGNEDQUEUE_PROP,
+AssignedUser,
+Either,
+ASSIGNEDUSER_PROP,
+AssignedUserWithUpdate,
+ASSIGNMENTADDED_EVENT,
+ASSIGNMENTCHANGED_EVENT,
+AssignmentDate,Time when entity last assigned
+ASSIGNMENTDATE_PROP,
+ASSIGNMENTREMOVED_EVENT,
+AssignmentRole,
+AssignmentStatus,Typelist describing assignment status.
+ASSIGNMENTSTATUS_PROP,
+BEANVERSION_PROP,
+CloseDate,
+Date,
+CLOSEDATE_PROP,
+Comments,Comments about this role assignment.
+COMMENTS_PROP,
+coreFinder,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+CurrentAssignment,Deprecated
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+Group,
+GroupID,
+ID_PROP,
+Job,Associated job.
+JOB_PROP,
+JOBUSERROLEASSIGNMENTADDED_EVENT,
+JOBUSERROLEASSIGNMENTCHANGED_EVENT,
+JOBUSERROLEASSIGNMENTREMOVED_EVENT,
+New,
+NewlyImported,
+PreviousGroup,Group to which this entity was previously assigned.
+PREVIOUSGROUP_PROP,
+PreviousQueue,Queue to which this entity was previously assigned.
+PREVIOUSQUEUE_PROP,
+PreviousUser,User to which this entity was previously assigned.
+PREVIOUSUSER_PROP,
+PublicID,
+ID,
+PUBLICID_PROP,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+Role,The role to which the user is assigned.
+ROLE_PROP,
+TYPE,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+User,
+UserID,
+ID,
+Internally,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+AutoDelete,Enable automatic deletion of entities between transactions
+AUTODELETE_PROP,
+BasedOnEffectiveDate,
+BASEDONEFFECTIVEDATE_PROP,
+BEANVERSION_PROP,
+coreFinder,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+DisableFormsInference,Should forms inference be disabled for this transaction?
+DISABLEFORMSINFERENCE_PROP,
+DisableRating,Disable rating entirely for migrated policies
+DISABLERATING_PROP,
+DisableSynchronization,Should product model synchronization be disabled for coverables
+DISABLESYNCHRONIZATION_PROP,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+ID_PROP,
+IsManualMigration_ECO,Identifies manually converted policies
+ISMANUALMIGRATION_ECO_PROP,
+Job,The corresponding job
+JOB_PROP,
+New,
+NewlyImported,
+PublicID,
+ID,
+PUBLICID_PROP,
+ReplacementCostInflated_ECO,Indicates if replacement cost has been inflated for this converted policy
+REPLACEMENTCOSTINFLATED_ECO_PROP,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+TYPE,
+UpdatePayload,Update a payload into the staging table
+UPDATEPAYLOAD_PROP,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+ID,
+Internally,
+ArchivePartition,Unique number to partition the data so that the multiple workers can work independently
+ARCHIVEPARTITION_DYNPROP,
+ARCHIVEPARTITION_PROP,
+BEANVERSION_DYNPROP,
+BEANVERSION_PROP,
+coreFinder,
+Frozen,
+FrozenSet,
+FROZENSET_DYNPROP,
+FROZENSET_PROP,
+ID_PROP,
+Job,
+A,
+JOB_PROP,
+LastEvalTime,The last time this job was evaluated against this policy hold.
+LASTEVALTIME_PROP,
+New,
+NewlyImported,
+Period,
+A,
+PERIOD_PROP,
+PolicyHold,
+A,
+POLICYHOLD_PROP,
+PublicID,
+ID,
+PUBLICID_PROP,
+TYPE,
+ID,
+Internally,
+Attempts,
+ATTEMPTS_DYNPROP,
+ATTEMPTS_PROP,
+AvailableSince,The time after which the work item can be tried. Must be null on failed work items
+AVAILABLESINCE_DYNPROP,
+AVAILABLESINCE_PROP,
+AvailableSinceAsDate,
+AvailableSinceAsLong,
+BusinessCreationTime,Work item creation time according to standard system clock.
+BUSINESSCREATIONTIME_PROP,
+CheckedOutBy,
+CHECKEDOUTBY_DYNPROP,
+CHECKEDOUTBY_PROP,
+coreFinder,
+CreationTime,
+CREATIONTIME_DYNPROP,
+CREATIONTIME_PROP,
+Exception,Stack trace of the exception
+EXCEPTION_DYNPROP,
+EXCEPTION_PROP,
+ID_DYNPROP,
+ID_PROP,
+LastUpdateTime,
+LASTUPDATETIME_DYNPROP,
+LASTUPDATETIME_PROP,
+New,
+NewlyImported,
+NumRetries,
+Priority,
+PRIORITY_DYNPROP,
+PRIORITY_PROP,
+ProcessHistory,
+ProcessHistoryID,
+The,
+PROCESSHISTORYID_DYNPROP,
+PROCESSHISTORYID_PROP,
+PublicID,
+ID,
+PUBLICID_DYNPROP,
+PUBLICID_PROP,
+QueueType,The queue.
+QUEUETYPE_PROP,
+Status,Status of this workitem.
+STATUS_DYNPROP,
+STATUS_PROP,
+Target,"A handle, generally the ID, to the target."
+TARGET_PROP,
+TYPE,
+ID,
+Internally,
+BEANVERSION_PROP,
+coreFinder,
+CreateTime,Timestamp when the object was created
+CREATETIME_PROP,
+CreateUser,User who created the object
+CREATEUSER_PROP,
+ID_PROP,
+JobType,The type of job associated with this rule
+JOBTYPE_PROP,
+LoadCommandID,LoadCommand for load where row was created. If not null this object was loaded via the loader.
+LOADCOMMANDID_PROP,
+New,
+NewlyImported,
+PolicyHoldRule,The policy hold rule containing this product type
+POLICYHOLDRULE_PROP,
+PublicID,
+ID,
+PUBLICID_PROP,
+Retired,
+RETIRED_DYNPROP,
+RetiredValue,"Whether the entity is still in use. A value of 0 means that the entity is not retired. If the entity is retired from active use, this field has a non-zero value equal to the entity's ID. Once an entity is retired, it should not be unretired."
+RETIREDVALUE_DYNPROP,
+RETIREDVALUE_PROP,
+TYPE,
+UpdateTime,Timestamp when the object was last updated
+UPDATETIME_PROP,
+UpdateUser,User who last updated the object
+UPDATEUSER_PROP,
+ID,
+Internally,
+ActualSchedule,The actual schedule
+ACTUALSCHEDULE_PROP,
+ConfigSchedule,The schedule from the configuration file
+CONFIGSCHEDULE_PROP,
+coreFinder,
+ID_DYNPROP,
+ID_PROP,
+New,
+NewlyImported,
+NextTime,The next time when the batch process has to be started
+NEXTTIME_PROP,
+ProcessType,The batch process
+PROCESSTYPE_PROP,
+PublicID,
+ID,
+PUBLICID_DYNPROP,
+PUBLICID_PROP,
+TYPE,
+Version,The bean version
+VERSION_PROP,

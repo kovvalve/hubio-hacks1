@@ -1,0 +1,149 @@
+You are a senior Python engineer. Build a small, production-ready RAG-based field mapping utility with the following behavior and structure.
+
+## High-level goal
+
+We want to automatically map a client's data-dictionary fields to our standardized Hubio Hub (HH) schema using a **two-step mapping**:
+
+  Client field → Guidewire-normalized `pc_*` table.field (GWH) → Hubio Hub `table.field` (HH)
+
+The solution must:
+
+1. Read the client’s field dictionary from a CSV (`JOB_fields.csv`).
+2. Ignore "virtual property" fields.
+3. For each non-virtual field:
+   - Use a RAG + LLM workflow to choose a **Guidewire `pc_* table.field`**.
+   - Use JSON mapping configs to derive the best **HH `table.field`**.
+4. Output a JSON array containing:
+   - `client_field` (original client field name, unchanged)
+   - `guidewire_field` (e.g. `"pc_pacost.standardamountbilling"` or `null`)
+   - `hubio_mapped_field` (e.g. `"pc_fin_transactions_information.stdamount_billing"` or `null`)
+   - `confidence_level` (float 0.0–1.0)
+
+
+## Inputs
+
+### 1. Client CSV (`JOB_fields.csv`)
+
+The client data dictionary is provided as a CSV file with **exactly** these columns:
+
+- `field_name`
+  - The **original client field / column name** as it appears in their data dictionary.
+  - This is an **immutable identifier**:
+    - Do NOT normalize it.
+    - No lowercasing, renaming, or changing underscores/spaces.
+  - In all outputs, `client_field` must be exactly equal to `field_name`.
+
+- `definition`
+  - Free-text business description of the field.
+  - Used by the RAG/LLM to infer business meaning and grain.
+
+- `is_virtual_property`
+  - Indicates whether this field is a **virtual/derived** property.
+  - Values might be `true/false`, `Y/N`, `1/0`, etc.; normalize to boolean.
+
+### 2. Reference knowledge (for RAG)
+
+we have JSON configs that describe the mapping:
+
+- `master_mapping_guide.txt`
+  - Human-readable guide describing:
+    - How to interpret client fields.
+    - How to map them to Guidewire `pc_*` tables and columns.
+    - How those GWH columns then map into HH tables/columns.
+
+- `gwh_to_hh_column_mapping.json`
+  - JSON structure describing HH target tables (e.g. `get_transactions`, `pc_fin_transactions_information`) and their source GWH tables + columns (e.g. `pc_job.jobnumber → get_transactions.jobnumber`). :contentReference[oaicite:0]{index=0}
+
+- `pc_raw_to_gwh_column_mapping.json`
+  - JSON describing how client raw/normalized columns map into Guidewire `pc_*` columns (GWH).
+
+- `hh_columns.json`
+  - JSON describing the HH table and column structures (names, descriptions, categories, etc.).
+
+The RAG index should embed **text** created from:
+
+1. `master_mapping_guide.txt` (as-is), and  
+2. **Synthetic text chunks generated from the JSON configs**, for example:
+   - `"HH table: get_transactions, source: pc_job.jobnumber -> get_transactions.jobnumber (jobnumber)"`
+   - `"HH table: pc_fin_transactions_information, source: pc_pacost.standardamountbilling -> stdamount_billing"`
+
+At startup, the code should:
+
+- Parse the JSON files.
+- Flatten them into descriptive text lines.
+- Combine those lines with `master_mapping_guide.txt`.
+- Chunk and embed this combined corpus.
+
+
+## Models
+
+Use:
+
+- **Embeddings**: `BAAI/bge-small-en` via `sentence-transformers` (local).
+- **LLM (reasoning)**: `llama-3.3-70b-versatile` via the Groq API.
+
+The LLM is responsible for:
+
+1. Interpreting each client field (`field_name`, `definition`).
+2. Choosing:
+   - A best Guidewire `pc_* table.field` (or `null`).
+   - A best HH `table.field` (or `null`).
+3. Estimating a `confidence_level` between 0.0 and 1.0.
+4. Returning a JSON object with the required keys.
+
+
+## Core behavior
+
+### 1. Load configuration
+
+Create `config.py` that:
+
+- Reads environment variables:
+
+  - `GROQ_API_KEY` (required).
+  - `EMBEDDING_MODEL` (default: `"BAAI/bge-small-en"`).
+  - `CHAT_MODEL` (default: `"llama-3.3-70b-versatile"`).
+  - `INPUT_DIR` (default: `"./input"`).
+  - `OUTPUT_DIR` (default: `"./output"`).
+  - `REFERENCE_TEXT_DOCS` (default: `["master_mapping_guide.txt"]`).
+  - `GWH_TO_HH_JSON` (default: `"gwh_to_hh_column_mapping.json"`).
+  - `RAW_TO_GWH_JSON` (default: `"pc_raw_to_gwh_column_mapping.json"`).
+  - `HH_COLUMNS_JSON` (default: `"hh_columns.json"`).
+  - `SKIP_VIRTUAL_PROPERTIES` (default: `"true"` – case-insensitive).
+
+- Defines tunable constants:
+
+  - `FAISS_INDEX_TOP_K = 5`              – number of top chunks to retrieve per query.
+  - `REF_CHUNK_SIZE_WORDS = 300`         – maximum words per reference chunk.
+  - `CSV_BATCH_SIZE_FIELDS = 25`         – number of client fields per LLM batch.
+  - `MAX_FIELDS_PER_MINUTE = 50`         – soft rate-limit guard.
+  - `SLEEP_SECONDS_BETWEEN_BATCHES = 5`  – pause between batches.
+  - `MIN_CONFIDENCE_DEFAULT = 0.6`       – default threshold for a “good” mapping.
+
+Expose:
+
+```python
+from dataclasses import dataclass
+from typing import List
+
+@dataclass
+class AppConfig:
+    groq_api_key: str
+    embedding_model: str
+    chat_model: str
+    input_dir: str
+    output_dir: str
+    reference_text_docs: List[str]
+    gwh_to_hh_json: str
+    raw_to_gwh_json: str
+    hh_columns_json: str
+    faiss_top_k: int
+    ref_chunk_size_words: int
+    csv_batch_size_fields: int
+    max_fields_per_minute: int
+    sleep_seconds_between_batches: int
+    min_confidence_default: float
+    skip_virtual_properties: bool
+
+def load_config() -> AppConfig:
+    ...
