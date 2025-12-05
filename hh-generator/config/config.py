@@ -5,7 +5,7 @@ from typing import List
 
 
 @dataclass
-class AppConfig:
+class AppConfig: 
     """Application configuration matching master prompt requirements."""
     groq_api_key: str
     embedding_model: str
